@@ -1,51 +1,22 @@
 {
- "ts": "2026-11-28T04:53:46Z",
- "gdelt": {
-  "semis": {
-   "now": 0.3722,
-   "ref": 0.7371,
-   "chg_pct": -49.5,
-   "points": 25,
-   "asof": "20261128T000000Z"
-  },
-  "ceasefire": {
-   "now": 0.397,
-   "ref": 0.1999,
-   "chg_pct": 98.6,
-   "points": 25,
-   "asof": "20261128T000000Z"
-  },
-  "taiwan": {
-   "now": 2.7416,
-   "ref": 1.974,
-   "chg_pct": 38.9,
-   "points": 25,
-   "asof": "20261128T000000Z"
-  },
-  "oil": {
-   "now": 0.1985,
-   "ref": 0.1624,
-   "chg_pct": 22.2,
-   "points": 25,
-   "asof": "20261128T000000Z"
-  }
- },
+ "ts": "2026-11-29T03:53:58Z",
+ "gdelt": {},
  "rss": {
   "bbc_world": {
-   "count": 21,
+   "count": 22,
    "titles": [
-    "Spanish PM and rivals rally supporters in final pitch for votes",
-    "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-    "Eight killed in Peruvian military helicopter crash",
-    "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-    "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-    "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-    "Millions of wives in South Asia unprotected from marital rape - study",
-    "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-    "Italy's former police chief rejected mafia inquiry allegations before death",
-    "Kenyan doomsday cult leader convicted over further 123 deaths",
-    "Rare turtles found inside baggage at Amsterdam airport",
-    "Severe Thanksgiving storms leave roads flooded and trees fallen"
+    "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+    "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+    "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+    "Google halts 'illegal construction' of Belgian AI data centre",
+    "Argentina's bid to stop Falklands oil drilling rejected",
+    "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+    "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+    "Costa Rica bars UN Special Rapporteur from entering country for award",
+    "OpenAI counter-sues Apple over alleged theft of trade secrets",
+    "Afghanistan explosion kills 10 students and injures more than 100, official says",
+    "Australian wrestler Bronson Reed dies aged 38, WWE says"
    ]
   },
   "bbc_business": {
@@ -68,23 +39,36 @@
   "aljazeera": {
    "count": 25,
    "titles": [
-    "El Nino-linked deluges flood cities in Peru, Ecuador",
-    "UN chief frontrunner urged to speak out over Albanese detention",
-    "‘Last local militant’: India declares victory but Kashmir’s rebels adapt",
-    "The split-second teamwork behind an F1 pit stop",
-    "Israeli strike on Doctors Without Borders clinic in Gaza kills two staff",
-    "Parts of US clean up after Thanksgiving storm lashes East Coast",
-    "Bulgarians demand action by French after Marseille match violence",
-    "Hunted beyond borders: Allegations of Tanzanian repression in Kenya",
-    "Taiwan votes in local elections to choose mayors, other leaders",
-    "Israel kills two MSF staff in targeted strike on Gaza clinic",
-    "Thousands of Puerto Ricans join ‘Day of National Outrage’ protest",
-    "Francesca Albanese seeks apology from Costa Rica after entry ban"
+    "Domestic abuse survivors find strength through boxing",
+    "Netanyahu proposes rotational govt as he fights for survival",
+    "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+    "Australia’s Labor suffers landslide defeat in Victoria state election",
+    "Police officer set on fire during Albania protests",
+    "Electric scooter interrupts Polish football match",
+    "Men in Vienna rally against violence towards women",
+    "Can the US regain influence in the Sahel?",
+    "Pilot ordered to abort landing as earthquake shakes LAX",
+    "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+    "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+    "Miraculous rescue of boy from borehole in Indonesia"
    ]
   },
   "un_news": {
-   "count": 0,
-   "titles": []
+   "count": 30,
+   "titles": [
+    "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+    "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+    "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
+    "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
+    "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
+    "Putting survivors at the centre of gender-based violence services",
+    "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
+    "Maritime trade stagnates amid geopolitical uncertainty",
+    "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
+    "Türk warns of widening risk of atrocity crimes against Palestinians",
+    "Governments and experts gather in Nairobi to tackle the global housing crisis",
+    "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’"
+   ]
   }
  },
  "cn": {
@@ -224,9 +208,13 @@
   }
  ],
  "errors": {
-  "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
+  "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests"
+  "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
