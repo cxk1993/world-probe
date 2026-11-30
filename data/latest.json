@@ -1,61 +1,85 @@
 {
- "ts": "2026-11-29T03:53:58Z",
- "gdelt": {},
+ "ts": "2026-11-30T04:28:01Z",
+ "gdelt": {
+  "ceasefire": {
+   "now": 0.3773,
+   "ref": 0.2014,
+   "chg_pct": 87.3,
+   "points": 27,
+   "asof": "20261130T000000Z"
+  },
+  "dedollar": {
+   "now": 0,
+   "ref": 0.0025,
+   "chg_pct": -100.0,
+   "points": 27,
+   "asof": "20261130T000000Z"
+  },
+  "taiwan": {
+   "now": 3.488,
+   "ref": 2.9239,
+   "chg_pct": 19.3,
+   "points": 27,
+   "asof": "20261130T000000Z"
+  }
+ },
  "rss": {
   "bbc_world": {
-   "count": 22,
+   "count": 31,
    "titles": [
-    "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-    "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-    "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-    "Google halts 'illegal construction' of Belgian AI data centre",
-    "Argentina's bid to stop Falklands oil drilling rejected",
-    "Dozens killed in Myanmar military strikes on wedding venue and school",
-    "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-    "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-    "Costa Rica bars UN Special Rapporteur from entering country for award",
-    "OpenAI counter-sues Apple over alleged theft of trade secrets",
-    "Afghanistan explosion kills 10 students and injures more than 100, official says",
-    "Australian wrestler Bronson Reed dies aged 38, WWE says"
+    "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
+    "North Korean barbecue boom points to cash influx from war and cyber-crime",
+    "Kim Jong Un to visit China, says state media",
+    "What you need to know about Rodrigo Duterte’s historic ICC trial",
+    "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+    "Harry Styles fan injured after falling from balcony at concert",
+    "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+    "Switzerland votes to ease strict arms export rules",
+    "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+    "The Beach Boys co-founder Mike Love dies aged 85",
+    "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+    "Bondi Beach shooting hero awarded top bravery honour in Australia"
    ]
   },
   "bbc_business": {
-   "count": 53,
+   "count": 46,
    "titles": [
+    "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+    "What's a tax code? And why you should check yours",
+    "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+    "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
     "Faisal Islam: Why Trump's new tariffs are less of a threat",
+    "Why is there a shortage of 'wizard' elevator mechanics?",
     "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
     "UK to pay 'participation' fee to deliver EU deals",
     "Asia made a big AI bet on Nvidia. What happens now?",
-    "My self-care ritual is a meal at a fancy restaurant - on my own",
-    "Why is there a shortage of 'wizard' elevator mechanics?",
+    "Why solo dining is a rising self-care trend",
     "Simon Jack: Is Poundland's US owner to blame for its collapse?",
-    "Millions of people to see average monthly mortgage payments rise by £100",
-    "New boss appointed to lead Travelodge",
-    "When will Poundland shops close? Five key questions answered",
-    "Norse Atlantic suspends all flights as it faces potential collapse",
-    "Drivers over 70 face eye tests every three years under new plans"
+    "Millions of people to see average monthly mortgage payments rise by £100"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Domestic abuse survivors find strength through boxing",
-    "Netanyahu proposes rotational govt as he fights for survival",
-    "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
-    "Australia’s Labor suffers landslide defeat in Victoria state election",
-    "Police officer set on fire during Albania protests",
-    "Electric scooter interrupts Polish football match",
-    "Men in Vienna rally against violence towards women",
-    "Can the US regain influence in the Sahel?",
-    "Pilot ordered to abort landing as earthquake shakes LAX",
-    "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-    "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
-    "Miraculous rescue of boy from borehole in Indonesia"
+    "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+    "Indonesians demand justice after teen dies in alleged bullying attack",
+    "Robot dogs join the fight against Haitian gangs",
+    "Israel to seek death penalty for Palestinian in first case under new law",
+    "ICE agent drags man out of shop, sprays people trying to intervene",
+    "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
+    "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+    "Why Argentina’s Congress passed gambling restrictions after years of delay",
+    "Spain’s far-right Vox leader celebrates Sanchez defeat",
+    "How Gambian women turn plastic waste into livelihoods",
+    "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+    "Iran war live: US claims to destroy Iranian mine-laying drone in Hormuz"
    ]
   },
   "un_news": {
    "count": 30,
    "titles": [
+    "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+    "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
     "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
     "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
     "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
@@ -65,9 +89,7 @@
     "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
     "Maritime trade stagnates amid geopolitical uncertainty",
     "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
-    "Türk warns of widening risk of atrocity crimes against Palestinians",
-    "Governments and experts gather in Nairobi to tackle the global housing crisis",
-    "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’"
+    "Türk warns of widening risk of atrocity crimes against Palestinians"
    ]
   }
  },
@@ -76,118 +98,118 @@
    {
     "name": "半导体ETF国联安",
     "grp": "科技",
-    "chg": 10.06
+    "chg": 10.05
    },
    {
     "name": "人工智能ETF易方达",
     "grp": "科技",
-    "chg": 10.02
+    "chg": 6.44
    },
    {
     "name": "中证1000ETF南方",
     "grp": "宽基",
-    "chg": 9.56
-   },
-   {
-    "name": "中证500ETF南方",
-    "grp": "宽基",
-    "chg": 8.76
+    "chg": 2.84
    },
    {
     "name": "军工ETF国泰",
     "grp": "科技",
-    "chg": 7.72
+    "chg": 2.63
+   },
+   {
+    "name": "中证500ETF南方",
+    "grp": "宽基",
+    "chg": 2.36
    },
    {
     "name": "新能源车ETF华夏",
     "grp": "制造",
-    "chg": 7.32
-   },
-   {
-    "name": "光伏ETF华泰柏瑞",
-    "grp": "制造",
-    "chg": 6.79
-   },
-   {
-    "name": "证券ETF国泰",
-    "grp": "地产金融",
-    "chg": 6.68
-   },
-   {
-    "name": "有色金属ETF南方",
-    "grp": "资源",
-    "chg": 6.24
-   },
-   {
-    "name": "恒生科技ETF华泰柏瑞",
-    "grp": "跨境",
-    "chg": 5.41
-   },
-   {
-    "name": "沪深300ETF华泰柏瑞",
-    "grp": "宽基",
-    "chg": 5.13
+    "chg": 1.62
    },
    {
     "name": "房地产ETF南方",
     "grp": "地产金融",
-    "chg": 4.78
-   },
-   {
-    "name": "医药ETF易方达",
-    "grp": "防御",
-    "chg": 3.47
-   },
-   {
-    "name": "上证50ETF华夏",
-    "grp": "宽基",
-    "chg": 3.42
-   },
-   {
-    "name": "日经ETF华夏",
-    "grp": "跨境",
-    "chg": 3.41
-   },
-   {
-    "name": "黄金ETF华安",
-    "grp": "商品",
-    "chg": 2.35
+    "chg": 1.45
    },
    {
     "name": "纳指ETF国泰",
     "grp": "跨境",
-    "chg": 1.69
+    "chg": 1.28
    },
    {
-    "name": "消费ETF汇添富",
-    "grp": "防御",
-    "chg": 0.29
+    "name": "光伏ETF华泰柏瑞",
+    "grp": "制造",
+    "chg": 1.21
    },
    {
-    "name": "煤炭ETF国泰",
+    "name": "日经ETF华夏",
+    "grp": "跨境",
+    "chg": 1.05
+   },
+   {
+    "name": "有色金属ETF南方",
     "grp": "资源",
-    "chg": -0.09
+    "chg": 0.31
+   },
+   {
+    "name": "黄金ETF华安",
+    "grp": "商品",
+    "chg": 0.27
    },
    {
     "name": "十年国债ETF国泰",
     "grp": "债券",
-    "chg": -0.19
+    "chg": 0.23
+   },
+   {
+    "name": "沪深300ETF华泰柏瑞",
+    "grp": "宽基",
+    "chg": 0.19
+   },
+   {
+    "name": "上证50ETF华夏",
+    "grp": "宽基",
+    "chg": 0.14
+   },
+   {
+    "name": "恒生科技ETF华泰柏瑞",
+    "grp": "跨境",
+    "chg": 0.0
+   },
+   {
+    "name": "消费ETF汇添富",
+    "grp": "防御",
+    "chg": -0.14
+   },
+   {
+    "name": "证券ETF国泰",
+    "grp": "地产金融",
+    "chg": -0.2
+   },
+   {
+    "name": "医药ETF易方达",
+    "grp": "防御",
+    "chg": -0.52
    },
    {
     "name": "银行ETF华宝",
     "grp": "地产金融",
-    "chg": -1.51
+    "chg": -1.1
+   },
+   {
+    "name": "煤炭ETF国泰",
+    "grp": "资源",
+    "chg": -1.12
    }
   ],
-  "median": 5.13,
-  "spread": 11.57,
+  "median": 0.31,
+  "spread": 11.17,
   "strong": [
    "半导体ETF国联安",
-   10.06
+   10.05
   ],
   "weak": [
-   "银行ETF华宝",
-   -1.51
+   "煤炭ETF国泰",
+   -1.12
   ]
  },
  "reach": [
@@ -212,9 +234,6 @@
   "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
