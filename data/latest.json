@@ -1,215 +1,215 @@
 {
- "ts": "2026-11-30T04:28:01Z",
+ "ts": "2026-12-01T12:04:51Z",
  "gdelt": {
-  "ceasefire": {
-   "now": 0.3773,
-   "ref": 0.2014,
-   "chg_pct": 87.3,
-   "points": 27,
-   "asof": "20261130T000000Z"
+  "tsmc": {
+   "now": 0.1017,
+   "ref": 0.1404,
+   "chg_pct": -27.6,
+   "points": 28,
+   "asof": "20261201T000000Z"
   },
   "dedollar": {
    "now": 0,
-   "ref": 0.0025,
-   "chg_pct": -100.0,
-   "points": 27,
-   "asof": "20261130T000000Z"
+   "ref": 0,
+   "chg_pct": null,
+   "points": 28,
+   "asof": "20261201T000000Z"
   },
   "taiwan": {
-   "now": 3.488,
-   "ref": 2.9239,
-   "chg_pct": 19.3,
-   "points": 27,
-   "asof": "20261130T000000Z"
+   "now": 2.9425,
+   "ref": 2.8663,
+   "chg_pct": 2.7,
+   "points": 28,
+   "asof": "20261201T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 31,
+   "count": 23,
    "titles": [
-    "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
-    "North Korean barbecue boom points to cash influx from war and cyber-crime",
-    "Kim Jong Un to visit China, says state media",
-    "What you need to know about Rodrigo Duterte’s historic ICC trial",
-    "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-    "Harry Styles fan injured after falling from balcony at concert",
-    "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-    "Switzerland votes to ease strict arms export rules",
-    "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-    "The Beach Boys co-founder Mike Love dies aged 85",
-    "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-    "Bondi Beach shooting hero awarded top bravery honour in Australia"
+    "Israeli extremists set fire to churches in West Bank, drawing outrage",
+    "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+    "French mother sentenced to 16 years for role as IS propagandist",
+    "Los Angeles braces for 'life-threatening' storms and flash floods",
+    "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+    "US judge pauses planned firing squad execution of Fort Hood attacker",
+    "Anthropic says it has found potential flaws in encryption technology",
+    "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+    "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+    "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
+    "Estonia's border shutdown with Russia poses dilemma for families",
+    "New Israeli government is opportunity for reset, Unrwa chief tells BBC"
    ]
   },
   "bbc_business": {
-   "count": 46,
+   "count": 52,
    "titles": [
-    "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
-    "What's a tax code? And why you should check yours",
-    "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-    "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
-    "Faisal Islam: Why Trump's new tariffs are less of a threat",
-    "Why is there a shortage of 'wizard' elevator mechanics?",
-    "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-    "UK to pay 'participation' fee to deliver EU deals",
-    "Asia made a big AI bet on Nvidia. What happens now?",
-    "Why solo dining is a rising self-care trend",
-    "Simon Jack: Is Poundland's US owner to blame for its collapse?",
-    "Millions of people to see average monthly mortgage payments rise by £100"
+    "Thames Water's lenders submit last ditch rescue plan",
+    "Anthropic says it has found theoretical weaknesses in encryption technology",
+    "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+    "How Nvidia became a money-making machine worth trillions",
+    "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
+    "US issues rare warning over risks of doing business in China",
+    "Below-inflation public sector pay would be a 'disgrace', union says",
+    "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+    "Should I fix my energy bill? Four things to consider as prices soar",
+    "East Midlands Railway to enter public ownership in May",
+    "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+    "Are you paying too much tax? Here's how to check"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-    "Indonesians demand justice after teen dies in alleged bullying attack",
-    "Robot dogs join the fight against Haitian gangs",
-    "Israel to seek death penalty for Palestinian in first case under new law",
-    "ICE agent drags man out of shop, sprays people trying to intervene",
-    "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
-    "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
-    "Why Argentina’s Congress passed gambling restrictions after years of delay",
-    "Spain’s far-right Vox leader celebrates Sanchez defeat",
-    "How Gambian women turn plastic waste into livelihoods",
-    "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
-    "Iran war live: US claims to destroy Iranian mine-laying drone in Hormuz"
+    "‘Slopaganda’ wins Oxford word of the year amid rising fears of AI influence",
+    "India and Pakistan have a new battlefield: Netflix",
+    "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
+    "Why is North Korea’s Kim Jong Un visiting China now?",
+    "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
+    "Palestine weekly: Israel kills Gaza officials; settlers run amok",
+    "Uzbekistan’s Sindarov leads Gukesh 4-2 in World Chess Championship",
+    "HIV infections rise in several countries as prevention funding falls",
+    "Why is Estonia closing all border crossings with Russia?",
+    "Palestine solidarity on display in Turkish football",
+    "Israeli settlers target churches in attacks on Palestinian villages",
+    "Nvidia’s Jensen Huang to appear before US Congress: What to expect"
    ]
   },
   "un_news": {
    "count": 30,
    "titles": [
+    "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
+    "Access is key to ending AIDS, UN warns, in call to action",
+    "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+    "Digital tools fuel a new era of human trafficking, UN report reveals",
+    "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+    "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+    "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+    "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
     "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
     "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
     "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
-    "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-    "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
-    "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
-    "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
-    "Putting survivors at the centre of gender-based violence services",
-    "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
-    "Maritime trade stagnates amid geopolitical uncertainty",
-    "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
-    "Türk warns of widening risk of atrocity crimes against Palestinians"
+    "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll"
    ]
   }
  },
  "cn": {
   "rows": [
    {
-    "name": "半导体ETF国联安",
-    "grp": "科技",
-    "chg": 10.05
-   },
-   {
-    "name": "人工智能ETF易方达",
-    "grp": "科技",
-    "chg": 6.44
-   },
-   {
-    "name": "中证1000ETF南方",
-    "grp": "宽基",
-    "chg": 2.84
-   },
-   {
-    "name": "军工ETF国泰",
-    "grp": "科技",
-    "chg": 2.63
-   },
-   {
-    "name": "中证500ETF南方",
-    "grp": "宽基",
-    "chg": 2.36
-   },
-   {
-    "name": "新能源车ETF华夏",
-    "grp": "制造",
-    "chg": 1.62
-   },
-   {
     "name": "房地产ETF南方",
     "grp": "地产金融",
-    "chg": 1.45
-   },
-   {
-    "name": "纳指ETF国泰",
-    "grp": "跨境",
-    "chg": 1.28
-   },
-   {
-    "name": "光伏ETF华泰柏瑞",
-    "grp": "制造",
-    "chg": 1.21
-   },
-   {
-    "name": "日经ETF华夏",
-    "grp": "跨境",
-    "chg": 1.05
+    "chg": 1.33
    },
    {
     "name": "有色金属ETF南方",
     "grp": "资源",
-    "chg": 0.31
-   },
-   {
-    "name": "黄金ETF华安",
-    "grp": "商品",
-    "chg": 0.27
-   },
-   {
-    "name": "十年国债ETF国泰",
-    "grp": "债券",
-    "chg": 0.23
-   },
-   {
-    "name": "沪深300ETF华泰柏瑞",
-    "grp": "宽基",
-    "chg": 0.19
-   },
-   {
-    "name": "上证50ETF华夏",
-    "grp": "宽基",
-    "chg": 0.14
-   },
-   {
-    "name": "恒生科技ETF华泰柏瑞",
-    "grp": "跨境",
-    "chg": 0.0
-   },
-   {
-    "name": "消费ETF汇添富",
-    "grp": "防御",
-    "chg": -0.14
-   },
-   {
-    "name": "证券ETF国泰",
-    "grp": "地产金融",
-    "chg": -0.2
-   },
-   {
-    "name": "医药ETF易方达",
-    "grp": "防御",
-    "chg": -0.52
-   },
-   {
-    "name": "银行ETF华宝",
-    "grp": "地产金融",
-    "chg": -1.1
+    "chg": 1.28
    },
    {
     "name": "煤炭ETF国泰",
     "grp": "资源",
-    "chg": -1.12
+    "chg": 1.05
+   },
+   {
+    "name": "纳指ETF国泰",
+    "grp": "跨境",
+    "chg": 0.65
+   },
+   {
+    "name": "银行ETF华宝",
+    "grp": "地产金融",
+    "chg": 0.44
+   },
+   {
+    "name": "消费ETF汇添富",
+    "grp": "防御",
+    "chg": 0.29
+   },
+   {
+    "name": "十年国债ETF国泰",
+    "grp": "债券",
+    "chg": 0.17
+   },
+   {
+    "name": "新能源车ETF华夏",
+    "grp": "制造",
+    "chg": -0.16
+   },
+   {
+    "name": "上证50ETF华夏",
+    "grp": "宽基",
+    "chg": -0.2
+   },
+   {
+    "name": "黄金ETF华安",
+    "grp": "商品",
+    "chg": -0.42
+   },
+   {
+    "name": "沪深300ETF华泰柏瑞",
+    "grp": "宽基",
+    "chg": -0.57
+   },
+   {
+    "name": "日经ETF华夏",
+    "grp": "跨境",
+    "chg": -0.59
+   },
+   {
+    "name": "半导体ETF国联安",
+    "grp": "科技",
+    "chg": -0.71
+   },
+   {
+    "name": "中证500ETF南方",
+    "grp": "宽基",
+    "chg": -0.86
+   },
+   {
+    "name": "中证1000ETF南方",
+    "grp": "宽基",
+    "chg": -0.94
+   },
+   {
+    "name": "医药ETF易方达",
+    "grp": "防御",
+    "chg": -1.03
+   },
+   {
+    "name": "证券ETF国泰",
+    "grp": "地产金融",
+    "chg": -1.6
+   },
+   {
+    "name": "军工ETF国泰",
+    "grp": "科技",
+    "chg": -1.83
+   },
+   {
+    "name": "光伏ETF华泰柏瑞",
+    "grp": "制造",
+    "chg": -2.06
+   },
+   {
+    "name": "人工智能ETF易方达",
+    "grp": "科技",
+    "chg": -2.62
+   },
+   {
+    "name": "恒生科技ETF华泰柏瑞",
+    "grp": "跨境",
+    "chg": -2.65
    }
   ],
-  "median": 0.31,
-  "spread": 11.17,
+  "median": -0.57,
+  "spread": 3.98,
   "strong": [
-   "半导体ETF国联安",
-   10.05
+   "房地产ETF南方",
+   1.33
   ],
   "weak": [
-   "煤炭ETF国泰",
-   -1.12
+   "恒生科技ETF华泰柏瑞",
+   -2.65
   ]
  },
  "reach": [
@@ -230,10 +230,10 @@
   }
  ],
  "errors": {
-  "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
   "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
