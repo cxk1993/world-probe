@@ -1,222 +1,209 @@
 {
- "ts": "2026-12-01T12:04:51Z",
+ "ts": "2026-12-02T18:25:31Z",
  "gdelt": {
-  "tsmc": {
-   "now": 0.1017,
-   "ref": 0.1404,
-   "chg_pct": -27.6,
-   "points": 28,
-   "asof": "20261201T000000Z"
+  "ai": {
+   "now": 3.7144,
+   "ref": 3.0716,
+   "chg_pct": 20.9,
+   "points": 29,
+   "asof": "20261202T000000Z"
+  },
+  "ceasefire": {
+   "now": 0.306,
+   "ref": 0.2262,
+   "chg_pct": 35.3,
+   "points": 29,
+   "asof": "20261202T000000Z"
   },
   "dedollar": {
    "now": 0,
    "ref": 0,
    "chg_pct": null,
-   "points": 28,
-   "asof": "20261201T000000Z"
-  },
-  "taiwan": {
-   "now": 2.9425,
-   "ref": 2.8663,
-   "chg_pct": 2.7,
-   "points": 28,
-   "asof": "20261201T000000Z"
+   "points": 29,
+   "asof": "20261202T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 23,
+   "count": 28,
    "titles": [
-    "Israeli extremists set fire to churches in West Bank, drawing outrage",
-    "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
-    "French mother sentenced to 16 years for role as IS propagandist",
-    "Los Angeles braces for 'life-threatening' storms and flash floods",
-    "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-    "US judge pauses planned firing squad execution of Fort Hood attacker",
-    "Anthropic says it has found potential flaws in encryption technology",
-    "Pakistan asks Netflix to block Indian content in tit-for-tat move",
-    "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-    "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
-    "Estonia's border shutdown with Russia poses dilemma for families",
-    "New Israeli government is opportunity for reset, Unrwa chief tells BBC"
+    "Rubio warns Ukraine war risks spreading into other countries",
+    "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+    "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+    "US considering new Arctic strategy that would push allies to ramp up security spending",
+    "North Korea and China pledged closer ties in Kim's first state visit",
+    "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+    "Trump condemns decision to strip John Wayne's name from California airport",
+    "Two children and police officer killed by man in New Jersey",
+    "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+    "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+    "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+    "China tested a new space-based weapon, Pentagon says"
    ]
   },
   "bbc_business": {
-   "count": 52,
+   "count": 56,
    "titles": [
-    "Thames Water's lenders submit last ditch rescue plan",
-    "Anthropic says it has found theoretical weaknesses in encryption technology",
-    "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-    "How Nvidia became a money-making machine worth trillions",
-    "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
-    "US issues rare warning over risks of doing business in China",
-    "Below-inflation public sector pay would be a 'disgrace', union says",
-    "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-    "Should I fix my energy bill? Four things to consider as prices soar",
-    "East Midlands Railway to enter public ownership in May",
-    "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-    "Are you paying too much tax? Here's how to check"
+    "Decision on Rosebank oil field likely to be pushed into next year",
+    "Open second bank account in case of cyber shutdown, Britons told",
+    "Where will Warren Buffett's billions go?",
+    "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+    "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+    "Could hackers take control of your car?",
+    "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
+    "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+    "Ford to end car production in Germany after more than 100 years",
+    "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+    "Discount retailer Poundstretcher up for sale, boss tells staff",
+    "How Nvidia became a money-making machine worth trillions"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "‘Slopaganda’ wins Oxford word of the year amid rising fears of AI influence",
-    "India and Pakistan have a new battlefield: Netflix",
-    "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
-    "Why is North Korea’s Kim Jong Un visiting China now?",
-    "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
-    "Palestine weekly: Israel kills Gaza officials; settlers run amok",
-    "Uzbekistan’s Sindarov leads Gukesh 4-2 in World Chess Championship",
-    "HIV infections rise in several countries as prevention funding falls",
-    "Why is Estonia closing all border crossings with Russia?",
-    "Palestine solidarity on display in Turkish football",
-    "Israeli settlers target churches in attacks on Palestinian villages",
-    "Nvidia’s Jensen Huang to appear before US Congress: What to expect"
+    "Will condemnation of Israeli settler attacks change anything?",
+    "US carmaker Ford recalls nearly 800,000 SUVs over carbon monoxide risk",
+    "Who is Naftali Bennett, and why is he key to Eisenkot’s bid to lead Israel?",
+    "Newcastle vs Manchester United LIVE: Premier League",
+    "Witnessing the Wounds: War survivors in Lebanon and Iraq heal through art",
+    "17 killed in Indonesia’s Papua region in independence anniversary unrest",
+    "As US, China deploy weapons into orbit, Is a space war on the horizon?",
+    "Yemen’s southern separatists see opening for resurgence after Houthi gains",
+    "At least three children among four killed by roadside bomb in Pakistan",
+    "What’s behind Netanyahu’s call for protests against Eisenkot’s coalition?",
+    "Russia says detained Japanese reporter was not operating as a journalist",
+    "Several people killed in Russian strike on Ukraine bus station"
    ]
   },
   "un_news": {
-   "count": 30,
-   "titles": [
-    "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
-    "Access is key to ending AIDS, UN warns, in call to action",
-    "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
-    "Digital tools fuel a new era of human trafficking, UN report reveals",
-    "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
-    "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
-    "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
-    "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
-    "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-    "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
-    "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
-    "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll"
-   ]
+   "count": 0,
+   "titles": []
   }
  },
  "cn": {
   "rows": [
    {
-    "name": "房地产ETF南方",
-    "grp": "地产金融",
-    "chg": 1.33
-   },
-   {
-    "name": "有色金属ETF南方",
-    "grp": "资源",
-    "chg": 1.28
-   },
-   {
-    "name": "煤炭ETF国泰",
-    "grp": "资源",
-    "chg": 1.05
-   },
-   {
-    "name": "纳指ETF国泰",
-    "grp": "跨境",
-    "chg": 0.65
-   },
-   {
-    "name": "银行ETF华宝",
-    "grp": "地产金融",
-    "chg": 0.44
-   },
-   {
-    "name": "消费ETF汇添富",
-    "grp": "防御",
-    "chg": 0.29
-   },
-   {
-    "name": "十年国债ETF国泰",
-    "grp": "债券",
-    "chg": 0.17
-   },
-   {
-    "name": "新能源车ETF华夏",
-    "grp": "制造",
-    "chg": -0.16
-   },
-   {
-    "name": "上证50ETF华夏",
-    "grp": "宽基",
-    "chg": -0.2
-   },
-   {
-    "name": "黄金ETF华安",
-    "grp": "商品",
-    "chg": -0.42
-   },
-   {
-    "name": "沪深300ETF华泰柏瑞",
-    "grp": "宽基",
-    "chg": -0.57
-   },
-   {
-    "name": "日经ETF华夏",
-    "grp": "跨境",
-    "chg": -0.59
+    "name": "人工智能ETF易方达",
+    "grp": "科技",
+    "chg": 2.27
    },
    {
     "name": "半导体ETF国联安",
     "grp": "科技",
-    "chg": -0.71
-   },
-   {
-    "name": "中证500ETF南方",
-    "grp": "宽基",
-    "chg": -0.86
-   },
-   {
-    "name": "中证1000ETF南方",
-    "grp": "宽基",
-    "chg": -0.94
-   },
-   {
-    "name": "医药ETF易方达",
-    "grp": "防御",
-    "chg": -1.03
-   },
-   {
-    "name": "证券ETF国泰",
-    "grp": "地产金融",
-    "chg": -1.6
+    "chg": 1.91
    },
    {
     "name": "军工ETF国泰",
     "grp": "科技",
-    "chg": -1.83
+    "chg": 1.76
+   },
+   {
+    "name": "中证1000ETF南方",
+    "grp": "宽基",
+    "chg": 1.11
+   },
+   {
+    "name": "中证500ETF南方",
+    "grp": "宽基",
+    "chg": 1.02
+   },
+   {
+    "name": "消费ETF汇添富",
+    "grp": "防御",
+    "chg": 1.0
    },
    {
     "name": "光伏ETF华泰柏瑞",
     "grp": "制造",
-    "chg": -2.06
+    "chg": 0.9
    },
    {
-    "name": "人工智能ETF易方达",
-    "grp": "科技",
-    "chg": -2.62
+    "name": "日经ETF华夏",
+    "grp": "跨境",
+    "chg": 0.34
+   },
+   {
+    "name": "房地产ETF南方",
+    "grp": "地产金融",
+    "chg": 0.28
+   },
+   {
+    "name": "十年国债ETF国泰",
+    "grp": "债券",
+    "chg": 0.05
+   },
+   {
+    "name": "XD上证50ETF华夏",
+    "grp": "宽基",
+    "chg": -0.14
+   },
+   {
+    "name": "沪深300ETF华泰柏瑞",
+    "grp": "宽基",
+    "chg": -0.19
+   },
+   {
+    "name": "银行ETF华宝",
+    "grp": "地产金融",
+    "chg": -0.33
+   },
+   {
+    "name": "煤炭ETF国泰",
+    "grp": "资源",
+    "chg": -0.6
+   },
+   {
+    "name": "纳指ETF国泰",
+    "grp": "跨境",
+    "chg": -0.6
+   },
+   {
+    "name": "证券ETF国泰",
+    "grp": "地产金融",
+    "chg": -0.71
+   },
+   {
+    "name": "有色金属ETF南方",
+    "grp": "资源",
+    "chg": -0.74
+   },
+   {
+    "name": "医药ETF易方达",
+    "grp": "防御",
+    "chg": -0.78
+   },
+   {
+    "name": "黄金ETF华安",
+    "grp": "商品",
+    "chg": -0.85
    },
    {
     "name": "恒生科技ETF华泰柏瑞",
     "grp": "跨境",
-    "chg": -2.65
+    "chg": -1.14
+   },
+   {
+    "name": "新能源车ETF华夏",
+    "grp": "制造",
+    "chg": -1.19
    }
   ],
-  "median": -0.57,
-  "spread": 3.98,
+  "median": -0.14,
+  "spread": 3.46,
   "strong": [
-   "房地产ETF南方",
-   1.33
+   "人工智能ETF易方达",
+   2.27
   ],
   "weak": [
-   "恒生科技ETF华泰柏瑞",
-   -2.65
+   "新能源车ETF华夏",
+   -1.19
   ]
  },
  "reach": [
   {
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=test&mode=artlist&maxrecords=1&format=json",
-   "status": 429,
-   "err": "http"
+   "status": 200,
+   "bytes": 379
   },
   {
    "url": "https://worldmonitor.app/llms.txt",
@@ -230,10 +217,10 @@
   }
  ],
  "errors": {
-  "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
-  "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
