@@ -1,146 +1,155 @@
 {
- "ts": "2026-12-02T18:25:31Z",
+ "ts": "2026-12-03T22:15:45Z",
  "gdelt": {
-  "ai": {
-   "now": 3.7144,
-   "ref": 3.0716,
-   "chg_pct": 20.9,
-   "points": 29,
-   "asof": "20261202T000000Z"
-  },
   "ceasefire": {
-   "now": 0.306,
-   "ref": 0.2262,
-   "chg_pct": 35.3,
+   "now": 0.1902,
+   "ref": 0.2438,
+   "chg_pct": -22.0,
    "points": 29,
-   "asof": "20261202T000000Z"
-  },
-  "dedollar": {
-   "now": 0,
-   "ref": 0,
-   "chg_pct": null,
-   "points": 29,
-   "asof": "20261202T000000Z"
+   "asof": "20261203T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 28,
+   "count": 38,
    "titles": [
-    "Rubio warns Ukraine war risks spreading into other countries",
-    "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-    "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-    "US considering new Arctic strategy that would push allies to ramp up security spending",
-    "North Korea and China pledged closer ties in Kim's first state visit",
-    "Chile judge frees French athletes held after posing at off-bounds geoglyph",
-    "Trump condemns decision to strip John Wayne's name from California airport",
-    "Two children and police officer killed by man in New Jersey",
-    "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-    "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-    "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-    "China tested a new space-based weapon, Pentagon says"
+    "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "Tech companies issue urgent call for advanced security over AI threat",
+    "Carney abandons 2030 climate target as his major projects bill advances",
+    "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+    "Ethiopia backs plans for Prime Minister Abiy to become president",
+    "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "China seeks to regulate relationships between humans and robots",
+    "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+    "Race to form new Israeli governing coalition hit by ultimatum",
+    "Record-breaking El Niño pushes global temperatures to new heights",
+    "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+    "Modi's bills to dramatically expand parliament cleared by lawmakers"
    ]
   },
   "bbc_business": {
-   "count": 56,
+   "count": 57,
    "titles": [
-    "Decision on Rosebank oil field likely to be pushed into next year",
-    "Open second bank account in case of cyber shutdown, Britons told",
-    "Where will Warren Buffett's billions go?",
-    "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-    "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-    "Could hackers take control of your car?",
-    "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
-    "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-    "Ford to end car production in Germany after more than 100 years",
-    "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-    "Discount retailer Poundstretcher up for sale, boss tells staff",
-    "How Nvidia became a money-making machine worth trillions"
+    "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "Electricity grid operator boss resigns as government backs fresh leadership",
+    "Petrol prices fall 16p in November in biggest monthly drop on record",
+    "Tech companies issue urgent call for advanced security over AI threat",
+    "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+    "'It used to be against my morals': The young defence entrepreneurs",
+    "China seeks to regulate relationships between humans and robots",
+    "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+    "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+    "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+    "'Christmas arrives' for Alstom with £1.7bn rail deal",
+    "Hospitals, schools and power plants to be banned from paying hacker ransoms"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Will condemnation of Israeli settler attacks change anything?",
-    "US carmaker Ford recalls nearly 800,000 SUVs over carbon monoxide risk",
-    "Who is Naftali Bennett, and why is he key to Eisenkot’s bid to lead Israel?",
-    "Newcastle vs Manchester United LIVE: Premier League",
-    "Witnessing the Wounds: War survivors in Lebanon and Iraq heal through art",
-    "17 killed in Indonesia’s Papua region in independence anniversary unrest",
-    "As US, China deploy weapons into orbit, Is a space war on the horizon?",
-    "Yemen’s southern separatists see opening for resurgence after Houthi gains",
-    "At least three children among four killed by roadside bomb in Pakistan",
-    "What’s behind Netanyahu’s call for protests against Eisenkot’s coalition?",
-    "Russia says detained Japanese reporter was not operating as a journalist",
-    "Several people killed in Russian strike on Ukraine bus station"
+    "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+    "50-vehicle pile-up in northern Italy leaves several people injured",
+    "Gaza hospitals face fuel crisis as patients’ lives hang in the balance",
+    "Report finds illicit groups expanding their reach across Brazilian Amazon",
+    "Masked French police attack protesters outside high school",
+    "UK court finds eight activists guilty over break-in at Israel-linked firm",
+    "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+    "Eisenkot’s push to form Israel government leaves Bennett isolated",
+    "Bitcoin plunges on encryption warnings",
+    "Vatican finds ‘many’ nuns, friars abused by Catholic Church superiors",
+    "Manchester United crisis: How much would Premier League relegation cost?",
+    "Jared Kushner sues publisher over book claiming he controlled ‘slush fund’"
    ]
   },
   "un_news": {
-   "count": 0,
-   "titles": []
+   "count": 30,
+   "titles": [
+    "Security Council LIVE: Protecting seafarers caught in the crossfire",
+    "UN condemns drone strike on humanitarian guesthouse in Sudan",
+    "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+    "New plan centres persons with disabilities at heart of aid response",
+    "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
+    "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
+    "Horn of Africa: &#039;Famine is never inevitable,&#039; Guterres warns, calling for swift action",
+    "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+    "New West Africa sea tragedy believed to leave more than 100 dead",
+    "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+    "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
+    "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis"
+   ]
   }
  },
  "cn": {
   "rows": [
    {
-    "name": "人工智能ETF易方达",
-    "grp": "科技",
-    "chg": 2.27
-   },
-   {
-    "name": "半导体ETF国联安",
-    "grp": "科技",
-    "chg": 1.91
-   },
-   {
-    "name": "军工ETF国泰",
-    "grp": "科技",
-    "chg": 1.76
-   },
-   {
-    "name": "中证1000ETF南方",
-    "grp": "宽基",
-    "chg": 1.11
-   },
-   {
-    "name": "中证500ETF南方",
-    "grp": "宽基",
-    "chg": 1.02
-   },
-   {
-    "name": "消费ETF汇添富",
-    "grp": "防御",
-    "chg": 1.0
-   },
-   {
-    "name": "光伏ETF华泰柏瑞",
-    "grp": "制造",
-    "chg": 0.9
+    "name": "黄金ETF华安",
+    "grp": "商品",
+    "chg": 2.05
    },
    {
     "name": "日经ETF华夏",
     "grp": "跨境",
-    "chg": 0.34
+    "chg": 1.57
+   },
+   {
+    "name": "中证1000ETF南方",
+    "grp": "宽基",
+    "chg": 0.71
+   },
+   {
+    "name": "有色金属ETF南方",
+    "grp": "资源",
+    "chg": 0.68
+   },
+   {
+    "name": "医药ETF易方达",
+    "grp": "防御",
+    "chg": 0.53
+   },
+   {
+    "name": "中证500ETF南方",
+    "grp": "宽基",
+    "chg": 0.51
+   },
+   {
+    "name": "纳指ETF国泰",
+    "grp": "跨境",
+    "chg": 0.51
+   },
+   {
+    "name": "新能源车ETF华夏",
+    "grp": "制造",
+    "chg": 0.48
+   },
+   {
+    "name": "军工ETF国泰",
+    "grp": "科技",
+    "chg": 0.3
    },
    {
     "name": "房地产ETF南方",
     "grp": "地产金融",
-    "chg": 0.28
+    "chg": 0.09
    },
    {
     "name": "十年国债ETF国泰",
     "grp": "债券",
-    "chg": 0.05
+    "chg": 0.0
    },
    {
-    "name": "XD上证50ETF华夏",
-    "grp": "宽基",
+    "name": "证券ETF国泰",
+    "grp": "地产金融",
+    "chg": -0.1
+   },
+   {
+    "name": "消费ETF汇添富",
+    "grp": "防御",
     "chg": -0.14
    },
    {
-    "name": "沪深300ETF华泰柏瑞",
-    "grp": "宽基",
-    "chg": -0.19
+    "name": "恒生科技ETF华泰柏瑞",
+    "grp": "跨境",
+    "chg": -0.23
    },
    {
     "name": "银行ETF华宝",
@@ -148,62 +157,52 @@
     "chg": -0.33
    },
    {
+    "name": "光伏ETF华泰柏瑞",
+    "grp": "制造",
+    "chg": -0.45
+   },
+   {
+    "name": "上证50ETF华夏",
+    "grp": "宽基",
+    "chg": -0.48
+   },
+   {
+    "name": "沪深300ETF华泰柏瑞",
+    "grp": "宽基",
+    "chg": -0.53
+   },
+   {
     "name": "煤炭ETF国泰",
     "grp": "资源",
-    "chg": -0.6
+    "chg": -0.69
    },
    {
-    "name": "纳指ETF国泰",
-    "grp": "跨境",
-    "chg": -0.6
+    "name": "人工智能ETF易方达",
+    "grp": "科技",
+    "chg": -1.18
    },
    {
-    "name": "证券ETF国泰",
-    "grp": "地产金融",
-    "chg": -0.71
-   },
-   {
-    "name": "有色金属ETF南方",
-    "grp": "资源",
-    "chg": -0.74
-   },
-   {
-    "name": "医药ETF易方达",
-    "grp": "防御",
-    "chg": -0.78
-   },
-   {
-    "name": "黄金ETF华安",
-    "grp": "商品",
-    "chg": -0.85
-   },
-   {
-    "name": "恒生科技ETF华泰柏瑞",
-    "grp": "跨境",
-    "chg": -1.14
-   },
-   {
-    "name": "新能源车ETF华夏",
-    "grp": "制造",
-    "chg": -1.19
+    "name": "半导体ETF国联安",
+    "grp": "科技",
+    "chg": -1.41
    }
   ],
-  "median": -0.14,
+  "median": 0.0,
   "spread": 3.46,
   "strong": [
-   "人工智能ETF易方达",
-   2.27
+   "黄金ETF华安",
+   2.05
   ],
   "weak": [
-   "新能源车ETF华夏",
-   -1.19
+   "半导体ETF国联安",
+   -1.41
   ]
  },
  "reach": [
   {
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=test&mode=artlist&maxrecords=1&format=json",
-   "status": 200,
-   "bytes": 379
+   "status": 429,
+   "err": "http"
   },
   {
    "url": "https://worldmonitor.app/llms.txt",
@@ -219,7 +218,9 @@
  "errors": {
   "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
  }
