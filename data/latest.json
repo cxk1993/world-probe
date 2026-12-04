@@ -1,208 +1,195 @@
 {
- "ts": "2026-12-03T22:15:45Z",
+ "ts": "2026-12-04T11:38:21Z",
  "gdelt": {
-  "ceasefire": {
-   "now": 0.1902,
-   "ref": 0.2438,
-   "chg_pct": -22.0,
+  "semis": {
+   "now": 1.0323,
+   "ref": 0.282,
+   "chg_pct": 266.1,
    "points": 29,
-   "asof": "20261203T000000Z"
+   "asof": "20261204T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
    "count": 38,
    "titles": [
+    "Five dead in serious incident at Russian nuclear centre, officials say",
     "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-    "Tech companies issue urgent call for advanced security over AI threat",
+    "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+    "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
+    "Exiled opposition leader Edmundo González returns to Venezuela",
     "Carney abandons 2030 climate target as his major projects bill advances",
-    "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-    "Ethiopia backs plans for Prime Minister Abiy to become president",
-    "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "Number of billionaires hits record high, banking giant says",
+    "Young Africans increasingly keen to study and work in China, report shows",
+    "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+    "New York City to ban fast e-bikes after fatal crashes",
     "China seeks to regulate relationships between humans and robots",
-    "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-    "Race to form new Israeli governing coalition hit by ultimatum",
-    "Record-breaking El Niño pushes global temperatures to new heights",
-    "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-    "Modi's bills to dramatically expand parliament cleared by lawmakers"
+    "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack"
    ]
   },
   "bbc_business": {
-   "count": 57,
+   "count": 52,
    "titles": [
+    "OECD upgrades UK growth outlook but  says inflation risks remain",
+    "The biggest revelations of Jensen Huang's week in Washington",
+    "Bitcoin hits two-year low over AI encryption fears",
     "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "From spending limits to wacky gifts: What makes a good Secret Santa present?",
+    "Why people see totally different social media comments",
+    "Number of billionaires hits record high, banking giant says",
+    "Who are the winners and losers from the Scottish Budget?",
     "Electricity grid operator boss resigns as government backs fresh leadership",
     "Petrol prices fall 16p in November in biggest monthly drop on record",
-    "Tech companies issue urgent call for advanced security over AI threat",
-    "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-    "'It used to be against my morals': The young defence entrepreneurs",
     "China seeks to regulate relationships between humans and robots",
-    "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
-    "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-    "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-    "'Christmas arrives' for Alstom with £1.7bn rail deal",
-    "Hospitals, schools and power plants to be banned from paying hacker ransoms"
+    "Tech companies issue urgent call for advanced security over AI threat"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
-    "50-vehicle pile-up in northern Italy leaves several people injured",
-    "Gaza hospitals face fuel crisis as patients’ lives hang in the balance",
-    "Report finds illicit groups expanding their reach across Brazilian Amazon",
-    "Masked French police attack protesters outside high school",
-    "UK court finds eight activists guilty over break-in at Israel-linked firm",
-    "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-    "Eisenkot’s push to form Israel government leaves Bennett isolated",
-    "Bitcoin plunges on encryption warnings",
-    "Vatican finds ‘many’ nuns, friars abused by Catholic Church superiors",
-    "Manchester United crisis: How much would Premier League relegation cost?",
-    "Jared Kushner sues publisher over book claiming he controlled ‘slush fund’"
+    "Italy’s right has made Islam itself the enemy",
+    "Chelsea vs Liverpool: Premier League – teams, prediction, lineups, start",
+    "Inside The Gambia’s election: Why votes are cast with marbles and bells",
+    "Iraq’s prime minister has authority, but he is still searching for control",
+    "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+    "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
+    "Philippine VP Duterte blasts ‘persecution’ at impeachment trial",
+    "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win",
+    "Philippine VP Sara Duterte testifies at impeachment trial",
+    "Man rescued from railway tracks seconds before train passes in Vietnam",
+    "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+    "Fire at Russian nuclear research centre kills five, no wider risk reported"
    ]
   },
   "un_news": {
-   "count": 30,
-   "titles": [
-    "Security Council LIVE: Protecting seafarers caught in the crossfire",
-    "UN condemns drone strike on humanitarian guesthouse in Sudan",
-    "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
-    "New plan centres persons with disabilities at heart of aid response",
-    "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
-    "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
-    "Horn of Africa: &#039;Famine is never inevitable,&#039; Guterres warns, calling for swift action",
-    "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
-    "New West Africa sea tragedy believed to leave more than 100 dead",
-    "Myanmar: UNICEF urges greater protection for children as violence ramps up",
-    "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
-    "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis"
-   ]
+   "count": 0,
+   "titles": []
   }
  },
  "cn": {
   "rows": [
    {
-    "name": "黄金ETF华安",
-    "grp": "商品",
-    "chg": 2.05
-   },
-   {
-    "name": "日经ETF华夏",
-    "grp": "跨境",
-    "chg": 1.57
-   },
-   {
-    "name": "中证1000ETF南方",
-    "grp": "宽基",
-    "chg": 0.71
-   },
-   {
-    "name": "有色金属ETF南方",
-    "grp": "资源",
-    "chg": 0.68
-   },
-   {
-    "name": "医药ETF易方达",
-    "grp": "防御",
-    "chg": 0.53
-   },
-   {
-    "name": "中证500ETF南方",
-    "grp": "宽基",
-    "chg": 0.51
-   },
-   {
-    "name": "纳指ETF国泰",
-    "grp": "跨境",
-    "chg": 0.51
-   },
-   {
-    "name": "新能源车ETF华夏",
-    "grp": "制造",
-    "chg": 0.48
-   },
-   {
-    "name": "军工ETF国泰",
-    "grp": "科技",
-    "chg": 0.3
-   },
-   {
-    "name": "房地产ETF南方",
-    "grp": "地产金融",
-    "chg": 0.09
-   },
-   {
-    "name": "十年国债ETF国泰",
-    "grp": "债券",
-    "chg": 0.0
-   },
-   {
-    "name": "证券ETF国泰",
-    "grp": "地产金融",
-    "chg": -0.1
-   },
-   {
     "name": "消费ETF汇添富",
     "grp": "防御",
-    "chg": -0.14
-   },
-   {
-    "name": "恒生科技ETF华泰柏瑞",
-    "grp": "跨境",
-    "chg": -0.23
+    "chg": 1.71
    },
    {
     "name": "银行ETF华宝",
     "grp": "地产金融",
-    "chg": -0.33
+    "chg": 1.11
    },
    {
-    "name": "光伏ETF华泰柏瑞",
-    "grp": "制造",
-    "chg": -0.45
+    "name": "医药ETF易方达",
+    "grp": "防御",
+    "chg": 0.52
+   },
+   {
+    "name": "十年国债ETF国泰",
+    "grp": "债券",
+    "chg": -0.02
    },
    {
     "name": "上证50ETF华夏",
     "grp": "宽基",
-    "chg": -0.48
+    "chg": -0.14
+   },
+   {
+    "name": "黄金ETF华安",
+    "grp": "商品",
+    "chg": -0.95
    },
    {
     "name": "沪深300ETF华泰柏瑞",
     "grp": "宽基",
-    "chg": -0.53
+    "chg": -1.19
+   },
+   {
+    "name": "证券ETF国泰",
+    "grp": "地产金融",
+    "chg": -1.53
+   },
+   {
+    "name": "纳指ETF国泰",
+    "grp": "跨境",
+    "chg": -1.7
+   },
+   {
+    "name": "军工ETF国泰",
+    "grp": "科技",
+    "chg": -1.82
    },
    {
     "name": "煤炭ETF国泰",
     "grp": "资源",
-    "chg": -0.69
+    "chg": -1.92
    },
    {
-    "name": "人工智能ETF易方达",
-    "grp": "科技",
-    "chg": -1.18
+    "name": "房地产ETF南方",
+    "grp": "地产金融",
+    "chg": -2.15
+   },
+   {
+    "name": "恒生科技ETF华泰柏瑞",
+    "grp": "跨境",
+    "chg": -2.3
    },
    {
     "name": "半导体ETF国联安",
     "grp": "科技",
-    "chg": -1.41
+    "chg": -2.38
+   },
+   {
+    "name": "人工智能ETF易方达",
+    "grp": "科技",
+    "chg": -2.8
+   },
+   {
+    "name": "中证500ETF南方",
+    "grp": "宽基",
+    "chg": -2.92
+   },
+   {
+    "name": "日经ETF华夏",
+    "grp": "跨境",
+    "chg": -3.14
+   },
+   {
+    "name": "光伏ETF华泰柏瑞",
+    "grp": "制造",
+    "chg": -3.15
+   },
+   {
+    "name": "新能源车ETF华夏",
+    "grp": "制造",
+    "chg": -4.0
+   },
+   {
+    "name": "中证1000ETF南方",
+    "grp": "宽基",
+    "chg": -4.05
+   },
+   {
+    "name": "有色金属ETF南方",
+    "grp": "资源",
+    "chg": -4.17
    }
   ],
-  "median": 0.0,
-  "spread": 3.46,
+  "median": -1.92,
+  "spread": 5.88,
   "strong": [
-   "黄金ETF华安",
-   2.05
+   "消费ETF汇添富",
+   1.71
   ],
   "weak": [
-   "半导体ETF国联安",
-   -1.41
+   "有色金属ETF南方",
+   -4.17
   ]
  },
  "reach": [
   {
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=test&mode=artlist&maxrecords=1&format=json",
-   "status": 429,
-   "err": "http"
+   "status": 200,
+   "bytes": 379
   },
   {
    "url": "https://worldmonitor.app/llms.txt",
@@ -216,10 +203,10 @@
   }
  ],
  "errors": {
-  "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
   "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
