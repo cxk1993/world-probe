@@ -1,69 +1,89 @@
 {
- "ts": "2026-12-04T11:38:21Z",
+ "ts": "2026-12-05T04:39:41Z",
  "gdelt": {
-  "semis": {
-   "now": 1.0323,
-   "ref": 0.282,
-   "chg_pct": 266.1,
-   "points": 29,
+  "tsmc": {
+   "now": 0.2195,
+   "ref": 0.0407,
+   "chg_pct": 439.3,
+   "points": 28,
+   "asof": "20261204T000000Z"
+  },
+  "ceasefire": {
+   "now": 0.2601,
+   "ref": 0.3503,
+   "chg_pct": -25.7,
+   "points": 28,
    "asof": "20261204T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 38,
+   "count": 37,
    "titles": [
-    "Five dead in serious incident at Russian nuclear centre, officials say",
-    "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-    "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-    "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
-    "Exiled opposition leader Edmundo González returns to Venezuela",
-    "Carney abandons 2030 climate target as his major projects bill advances",
+    "Five killed in explosion at Russian nuclear centre, officials say",
+    "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+    "She spent millions on her ex-husband and his family - then they brutally killed her",
+    "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+    "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "Botswana Star diamond set for world tour before it is cut up and auctioned",
+    "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+    "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+    "Trump posthumously pardons jazz legend Billie Holiday",
     "Number of billionaires hits record high, banking giant says",
-    "Young Africans increasingly keen to study and work in China, report shows",
-    "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-    "New York City to ban fast e-bikes after fatal crashes",
-    "China seeks to regulate relationships between humans and robots",
-    "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack"
+    "Young Africans increasingly keen to study and work in China, report shows"
    ]
   },
   "bbc_business": {
-   "count": 52,
+   "count": 54,
    "titles": [
+    "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+    "Wall Street to launch all-night share trading",
     "OECD upgrades UK growth outlook but  says inflation risks remain",
+    "Why people see totally different social media comments",
+    "State pension and child maintenance sites back online after cyber-attack",
+    "Chancellor confirms £1.2bn miners' pension cash move",
+    "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
     "The biggest revelations of Jensen Huang's week in Washington",
     "Bitcoin hits two-year low over AI encryption fears",
-    "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-    "From spending limits to wacky gifts: What makes a good Secret Santa present?",
-    "Why people see totally different social media comments",
-    "Number of billionaires hits record high, banking giant says",
-    "Who are the winners and losers from the Scottish Budget?",
-    "Electricity grid operator boss resigns as government backs fresh leadership",
-    "Petrol prices fall 16p in November in biggest monthly drop on record",
-    "China seeks to regulate relationships between humans and robots",
-    "Tech companies issue urgent call for advanced security over AI threat"
+    "Number of billionaires hits record high, banking giant says"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Italy’s right has made Islam itself the enemy",
-    "Chelsea vs Liverpool: Premier League – teams, prediction, lineups, start",
-    "Inside The Gambia’s election: Why votes are cast with marbles and bells",
-    "Iraq’s prime minister has authority, but he is still searching for control",
-    "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
-    "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
-    "Philippine VP Duterte blasts ‘persecution’ at impeachment trial",
-    "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win",
-    "Philippine VP Sara Duterte testifies at impeachment trial",
-    "Man rescued from railway tracks seconds before train passes in Vietnam",
-    "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-    "Fire at Russian nuclear research centre kills five, no wider risk reported"
+    "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+    "Nvidia CEO accused of ‘willful blindness’ after transcript released",
+    "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+    "Pilot films anti-government leaflet drop stunt over Cuban capital",
+    "ICC hears testimony linking ex-Philippines president to death squads",
+    "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+    "Rights group urges probe into suspected Israeli looting of property in Gaza",
+    "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+    "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+    "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+    "Four children among 23 migrants found dead after boat sinks off Tunisia",
+    "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’"
    ]
   },
   "un_news": {
-   "count": 0,
-   "titles": []
+   "count": 30,
+   "titles": [
+    "Gaza: Suspected meningitis cases quadruple",
+    "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+    "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+    "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+    "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
+    "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+    "Security Council LIVE: Protecting seafarers caught in the crossfire",
+    "UN condemns drone strike on humanitarian guesthouse in Sudan",
+    "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+    "New plan centres persons with disabilities at heart of aid response",
+    "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
+    "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique"
+   ]
   }
  },
  "cn": {
@@ -188,8 +208,8 @@
  "reach": [
   {
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=test&mode=artlist&maxrecords=1&format=json",
-   "status": 200,
-   "bytes": 379
+   "status": 429,
+   "err": "http"
   },
   {
    "url": "https://worldmonitor.app/llms.txt",
@@ -203,10 +223,9 @@
   }
  ],
  "errors": {
-  "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
-  "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
