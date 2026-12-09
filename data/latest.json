@@ -1,229 +1,208 @@
 {
- "ts": "2026-12-08T08:29:58Z",
+ "ts": "2026-12-09T07:52:21Z",
  "gdelt": {
   "semis": {
-   "now": 0.8562,
-   "ref": 0.4998,
-   "chg_pct": 71.3,
-   "points": 27,
-   "asof": "20261206T000000Z"
-  },
-  "ceasefire": {
-   "now": 1.7979,
-   "ref": 0.2128,
-   "chg_pct": 744.9,
-   "points": 27,
-   "asof": "20261206T000000Z"
-  },
-  "dedollar": {
-   "now": 0,
-   "ref": 0,
-   "chg_pct": null,
-   "points": 27,
-   "asof": "20261206T000000Z"
-  },
-  "taiwan": {
-   "now": 5.9932,
-   "ref": 2.1822,
-   "chg_pct": 174.6,
-   "points": 27,
-   "asof": "20261206T000000Z"
+   "now": 0.5774,
+   "ref": 0.7136,
+   "chg_pct": -19.1,
+   "points": 29,
+   "asof": "20261209T000000Z"
   },
   "oil": {
-   "now": 0,
-   "ref": 0.1979,
-   "chg_pct": -100.0,
-   "points": 27,
-   "asof": "20261206T000000Z"
+   "now": 0.3609,
+   "ref": 0.2472,
+   "chg_pct": 46.0,
+   "points": 29,
+   "asof": "20261209T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 23,
+   "count": 34,
    "titles": [
-    "Germany facing watershed as far-right AfD nears real power for first time",
-    "Two years after Assad, optimism gives way to realism in Syria",
-    "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+    "World on borrowed time with AI safety, Microsoft warns",
+    "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+    "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "Far right takes power in German state for first time since World War Two",
+    "Iran in public shutdown over flu outbreak and gas shortages",
+    "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "Batman and Daredevil comic book author Frank Miller dies at 69",
+    "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+    "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+    "Alexandria Ocasio-Cortez to run for Senate in 2028",
     "North Koreans told to use app to donate for warships",
-    "Ethiopian athlete Frehiwot Gesese found dead at 20",
-    "Indigenous deaths in custody jump to record level in Australia",
-    "Belgian murderer swaps clothes with daughter to escape prison",
-    "Nasa publishes first images of the Universe from new space telescope",
-    "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-    "Snubs and surprises from this year's Golden Globe nominations",
-    "Retail giant Woolworths websites down after new suspected cyberattack"
+    "Ethiopian athlete Frehiwot Gesese found killed at home"
    ]
   },
   "bbc_business": {
-   "count": 51,
+   "count": 50,
    "titles": [
-    "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-    "Social media to be banned for under-16s from May",
-    "Retail giant Woolworths websites down after new suspected cyberattack",
-    "More than 10,000 homes built on flood-risk land this year",
-    "Moment French billionaire is slapped in the face as he arrives at court",
-    "Nvidia shares fall further as Huang's affair delays financial filing",
-    "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-    "Warning ticket prices will rise if more budget airlines collapse",
-    "India wants to be a chip powerhouse. What's standing in its way?",
-    "Are you already spending too much? Here's how to stop",
-    "OpenAI boss says US government wants closer ties with AI firms over security risks",
-    "New 23-hour-a-day Wall Street trading kicks off"
+    "JCB boss called before MPs over claims its diggers are being sold to Russia",
+    "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+    "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+    "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "A resurgence for the soap that grows on trees",
+    "Ferrari boss says controversial EV was launched in wrong colour",
+    "'Knock louder!' - Parcel delivery firms may face stricter rules",
+    "Call to speed up botched insulation repairs over fears it could take 10 years",
+    "World on borrowed time with AI safety, Microsoft warns",
+    "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+    "Tories pledge to scrap stamp duty on shares for most companies",
+    "India to release bulk whisky held in trade tariff row"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Afghanistan says at least three soldiers killed in Pakistani strike",
-    "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
-    "Gunmen storm hospital in bid to free suspected Brazilian crime boss",
-    "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
-    "Attacks on water systems are now a common feature of war",
-    "California sentences Park Fire arsonist to 34 years to life in prison",
-    "Australian man arrested on suspicion of spying for China",
-    "Failed UN leadership is failing UN staff",
-    "Messi to consider football future ‘year by year’ after difficult period",
-    "Trump demands ‘retribution’ over fatal subway attack",
-    "ICE officer kicked in head as their suspect escapes",
-    "Pakistani air strike kills three Afghan soldiers in Nimroz, official says"
+    "Syrians mark second anniversary of revolution, but huge challenges remain",
+    "Hezbollah calls for nationwide strike as Lebanon protests escalate",
+    "Spanish commentator apologises after racist remarks allegation about Gukesh",
+    "South Korea’s governing party files motion to impeach chief justice",
+    "Ex-footballer Robinho granted day release from prison during rape sentence",
+    "Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa",
+    "Can the Gulf achieve digital sovereignty without digital resilience?",
+    "Boxing clever with the chessboxers of London",
+    "Nancy Pelosi bids farewell to the House",
+    "EU set to unveil ‘kill switch’ in case of trade war with China",
+    "Protests hit Canada over bill to speed major projects",
+    "AI is ‘slipping beyond our control’, top Microsoft executive warns"
    ]
   },
   "un_news": {
    "count": 30,
    "titles": [
+    "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+    "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+    "Nearly 4 million Syrians return home two years after political transition",
+    "Ebola patients treated under gunfire as violence threatens DR Congo response",
+    "Security Council LIVE: Tackling drug trafficking in Africa",
+    "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+    "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
+    "Aiming Higher initiative increases education opportunities for young refugees",
+    "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
     "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
     "Security Council LIVE: Updates on Iran’s nuclear programme",
-    "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-    "Live: Myanmar crisis in the spotlight",
-    "Lebanon: Two years after conflict, return is not recovery for displaced families",
-    "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-    "Guterres: International humanitarian law under serious attack worldwide",
-    "Humanitarians seek $37 billion for aid operations in 2027",
-    "Malawi: From surviving child marriage to running a business",
-    "When harmony crosses borders",
-    "Deadly fighting derails Ebola response in DR Congo",
-    "Indonesia: HIV treatment coverage jumps by nearly 50 per cent"
+    "General Assembly reaffirms support for UNRWA and warns against dismantling agency"
    ]
   }
  },
  "cn": {
   "rows": [
    {
-    "name": "军工ETF国泰",
-    "grp": "科技",
-    "chg": 4.15
-   },
-   {
-    "name": "有色金属ETF南方",
-    "grp": "资源",
-    "chg": 3.88
-   },
-   {
-    "name": "中证1000ETF南方",
-    "grp": "宽基",
-    "chg": 3.5
-   },
-   {
     "name": "半导体ETF国联安",
     "grp": "科技",
-    "chg": 3.25
-   },
-   {
-    "name": "中证500ETF南方",
-    "grp": "宽基",
-    "chg": 2.76
-   },
-   {
-    "name": "房地产ETF南方",
-    "grp": "地产金融",
-    "chg": 2.76
-   },
-   {
-    "name": "人工智能ETF易方达",
-    "grp": "科技",
-    "chg": 2.67
-   },
-   {
-    "name": "煤炭ETF国泰",
-    "grp": "资源",
-    "chg": 2.28
-   },
-   {
-    "name": "光伏ETF华泰柏瑞",
-    "grp": "制造",
-    "chg": 1.88
-   },
-   {
-    "name": "恒生科技ETF华泰柏瑞",
-    "grp": "跨境",
-    "chg": 1.15
-   },
-   {
-    "name": "新能源车ETF华夏",
-    "grp": "制造",
-    "chg": 1.09
-   },
-   {
-    "name": "日经ETF华夏",
-    "grp": "跨境",
-    "chg": 1.05
-   },
-   {
-    "name": "医药ETF易方达",
-    "grp": "防御",
-    "chg": 1.03
-   },
-   {
-    "name": "证券ETF国泰",
-    "grp": "地产金融",
-    "chg": 0.83
-   },
-   {
-    "name": "黄金ETF华安",
-    "grp": "商品",
-    "chg": 0.74
-   },
-   {
-    "name": "沪深300ETF华泰柏瑞",
-    "grp": "宽基",
-    "chg": 0.62
-   },
-   {
-    "name": "纳指ETF国泰",
-    "grp": "跨境",
-    "chg": 0.61
+    "chg": 0.24
    },
    {
     "name": "上证50ETF华夏",
     "grp": "宽基",
-    "chg": 0.1
+    "chg": 0.14
    },
    {
-    "name": "十年国债ETF国泰",
-    "grp": "债券",
-    "chg": 0.06
+    "name": "煤炭ETF国泰",
+    "grp": "资源",
+    "chg": 0.09
+   },
+   {
+    "name": "人工智能ETF易方达",
+    "grp": "科技",
+    "chg": 0.0
    },
    {
     "name": "消费ETF汇添富",
     "grp": "防御",
-    "chg": -0.27
+    "chg": 0.0
+   },
+   {
+    "name": "十年国债ETF国泰",
+    "grp": "债券",
+    "chg": 0.0
    },
    {
     "name": "银行ETF华宝",
     "grp": "地产金融",
-    "chg": -0.77
+    "chg": -0.33
+   },
+   {
+    "name": "中证500ETF南方",
+    "grp": "宽基",
+    "chg": -0.41
+   },
+   {
+    "name": "证券ETF国泰",
+    "grp": "地产金融",
+    "chg": -0.41
+   },
+   {
+    "name": "沪深300ETF华泰柏瑞",
+    "grp": "宽基",
+    "chg": -0.46
+   },
+   {
+    "name": "光伏ETF华泰柏瑞",
+    "grp": "制造",
+    "chg": -0.61
+   },
+   {
+    "name": "新能源车ETF华夏",
+    "grp": "制造",
+    "chg": -0.75
+   },
+   {
+    "name": "黄金ETF华安",
+    "grp": "商品",
+    "chg": -0.84
+   },
+   {
+    "name": "有色金属ETF南方",
+    "grp": "资源",
+    "chg": -0.9
+   },
+   {
+    "name": "中证1000ETF南方",
+    "grp": "宽基",
+    "chg": -0.95
+   },
+   {
+    "name": "军工ETF国泰",
+    "grp": "科技",
+    "chg": -1.02
+   },
+   {
+    "name": "恒生科技ETF华泰柏瑞",
+    "grp": "跨境",
+    "chg": -1.14
+   },
+   {
+    "name": "纳指ETF国泰",
+    "grp": "跨境",
+    "chg": -1.17
+   },
+   {
+    "name": "房地产ETF南方",
+    "grp": "地产金融",
+    "chg": -1.2
+   },
+   {
+    "name": "日经ETF华夏",
+    "grp": "跨境",
+    "chg": -1.44
+   },
+   {
+    "name": "医药ETF易方达",
+    "grp": "防御",
+    "chg": -1.78
    }
   ],
-  "median": 1.09,
-  "spread": 4.92,
+  "median": -0.61,
+  "spread": 2.02,
   "strong": [
-   "军工ETF国泰",
-   4.15
+   "半导体ETF国联安",
+   0.24
   ],
   "weak": [
-   "银行ETF华宝",
-   -0.77
+   "医药ETF易方达",
+   -1.78
   ]
  },
  "reach": [
@@ -246,6 +225,9 @@
  "errors": {
   "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
   "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests"
+  "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
