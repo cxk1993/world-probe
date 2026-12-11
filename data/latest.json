@@ -1,208 +1,222 @@
 {
- "ts": "2026-12-10T11:29:45Z",
+ "ts": "2026-12-11T12:14:54Z",
  "gdelt": {
-  "ceasefire": {
-   "now": 0.1694,
-   "ref": 0.1798,
-   "chg_pct": -5.8,
+  "semis": {
+   "now": 0.5624,
+   "ref": 0.1821,
+   "chg_pct": 208.8,
    "points": 28,
-   "asof": "20261209T000000Z"
+   "asof": "20261210T000000Z"
+  },
+  "dedollar": {
+   "now": 0,
+   "ref": 0,
+   "chg_pct": null,
+   "points": 28,
+   "asof": "20261210T000000Z"
+  },
+  "taiwan": {
+   "now": 0.964,
+   "ref": 0.8699,
+   "chg_pct": 10.8,
+   "points": 28,
+   "asof": "20261210T000000Z"
   },
   "oil": {
-   "now": 0.2465,
-   "ref": 0.2472,
-   "chg_pct": -0.3,
+   "now": 0.1808,
+   "ref": 0.0607,
+   "chg_pct": 197.9,
    "points": 28,
-   "asof": "20261209T000000Z"
+   "asof": "20261210T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 37,
+   "count": 24,
    "titles": [
-    "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-    "Why this super El Niño is raising new questions about our changing climate",
-    "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-    "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-    "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-    "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-    "Chinese graduates are paying to secure office jobs - only to find they may have been scammed",
-    "Elephants join search for Indian tiger on the loose for six days",
-    "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-    "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-    "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-    "Colombian president says his helicopter was targeted in drone attack that killed woman"
+    "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
+    "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+    "Eritreans flee to the mountains as military call-up intensifies",
+    "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "Internet-famous monkey Punch dies aged one",
+    "India-Bangladesh water treaty set to expire with no deal in sight",
+    "Canada has been quietly building its first ever foreign spy service, Carney says",
+    "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+    "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+    "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+    "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems"
    ]
   },
   "bbc_business": {
    "count": 51,
    "titles": [
-    "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-    "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-    "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-    "Businesses told to patch systems over vulnerability in Microsoft software",
-    "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-    "More teetotallers, more trade wars - the woes facing California's wine industry",
-    "Chinese graduates are paying to secure office jobs - only to find they may have been scammed",
-    "Fed raises interest rates as Trump demands a cut - here's what it means",
-    "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
-    "UK government drops JCB from event after claims it sold diggers to Russia",
-    "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-    "Anthropic tries to block Claude AI from being used to crack security systems"
+    "UK economy stalls in October but overall growth robust",
+    "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+    "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+    "From Christmas parties to leaving dos: Should you always go to work socials?",
+    "Why packaging is becoming collectable",
+    "What GWR renationalisation means for passengers",
+    "Construction jobs shielded as visa rules tightened further",
+    "Who is Time Person of The Year Dario Amodei?",
+    "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+    "Royal Mail six-day delivery duty may need to change, regulator says",
+    "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "US confirms FBI’s Patel made unannounced trip to Russia",
-    "Hezbollah calls for day of protest against the government in Lebanon",
-    "Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
-    "EU states agree deal to fast-track military movement across Europe",
-    "UK social media ban: child protection or surveillance?",
-    "Pakistani singers behind hit ‘Alfaaz’ speak to Al Jazeera",
-    "Russia strikes another mall in Ukraine",
-    "What you need to know about the Women’s World Cup draw in Brazil",
-    "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
-    "Global temperatures exceed 2 degrees for first time on record",
-    "North Korea spends second day launching ballistic missiles",
-    "Women footballers want better tournament pay, conditions: FIFPRO"
+    "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
+    "Sections of huge medieval church are unearthed in Sudan",
+    "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
+    "In Gaza, I dream of tomatoes and baby clothes",
+    "Russian strikes kill at least 16, target key infrastructure across Ukraine",
+    "Reframing Morocco: Fatna’s Story",
+    "Jazz’s Keyonte George sinks Lakers in final second thriller – NBA roundup",
+    "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
+    "Infantino’s presidency rival Tashima says FIFA faces ‘final crossroads’",
+    "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
+    "Fury vs Joshua: Unhyped and years late, but ‘huge’ fight is finally here",
+    "US chip controls are alienating allies rather than containing China"
    ]
   },
   "un_news": {
    "count": 30,
    "titles": [
+    "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+    "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+    "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+    "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+    "‘A minister of water without water’: UN conference closes with call for action, not just talk",
+    "Security Council LIVE: Afghanistan in the spotlight",
+    "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
+    "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
+    "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
     "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
     "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
-    "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-    "UN rights chief warns of worsening conflicts, shrinking freedoms",
-    "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
-    "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
-    "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
-    "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
-    "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
-    "Nearly 4 million Syrians return home two years after political transition",
-    "Ebola patients treated under gunfire as violence threatens DR Congo response",
-    "Security Council LIVE: Tackling drug trafficking in Africa"
+    "Civilian harm in Ukraine at highest level since early 2022, new report finds"
    ]
   }
  },
  "cn": {
   "rows": [
    {
-    "name": "消费ETF汇添富",
-    "grp": "防御",
-    "chg": 2.04
-   },
-   {
-    "name": "房地产ETF南方",
-    "grp": "地产金融",
-    "chg": 1.97
-   },
-   {
-    "name": "恒生科技ETF华泰柏瑞",
-    "grp": "跨境",
-    "chg": 1.62
-   },
-   {
-    "name": "有色金属ETF南方",
-    "grp": "资源",
-    "chg": 1.21
-   },
-   {
-    "name": "新能源车ETF华夏",
-    "grp": "制造",
-    "chg": 1.17
-   },
-   {
-    "name": "中证1000ETF南方",
-    "grp": "宽基",
-    "chg": 1.08
-   },
-   {
-    "name": "中证500ETF南方",
-    "grp": "宽基",
-    "chg": 1.04
-   },
-   {
-    "name": "半导体ETF国联安",
-    "grp": "科技",
-    "chg": 0.97
-   },
-   {
-    "name": "光伏ETF华泰柏瑞",
-    "grp": "制造",
-    "chg": 0.77
-   },
-   {
-    "name": "证券ETF国泰",
-    "grp": "地产金融",
-    "chg": 0.72
-   },
-   {
-    "name": "黄金ETF华安",
-    "grp": "商品",
-    "chg": 0.71
-   },
-   {
-    "name": "沪深300ETF华泰柏瑞",
-    "grp": "宽基",
-    "chg": 0.59
-   },
-   {
-    "name": "日经ETF华夏",
-    "grp": "跨境",
-    "chg": 0.55
-   },
-   {
-    "name": "医药ETF易方达",
-    "grp": "防御",
-    "chg": 0.52
-   },
-   {
     "name": "煤炭ETF国泰",
     "grp": "资源",
-    "chg": 0.51
+    "chg": 0.43
    },
    {
     "name": "银行ETF华宝",
     "grp": "地产金融",
-    "chg": 0.45
+    "chg": 0.11
    },
    {
-    "name": "人工智能ETF易方达",
-    "grp": "科技",
-    "chg": 0.22
-   },
-   {
-    "name": "军工ETF国泰",
-    "grp": "科技",
-    "chg": 0.21
-   },
-   {
-    "name": "纳指ETF国泰",
-    "grp": "跨境",
-    "chg": 0.14
+    "name": "新能源车ETF华夏",
+    "grp": "制造",
+    "chg": 0.08
    },
    {
     "name": "十年国债ETF国泰",
     "grp": "债券",
-    "chg": 0.14
+    "chg": 0.03
+   },
+   {
+    "name": "医药ETF易方达",
+    "grp": "防御",
+    "chg": 0.0
+   },
+   {
+    "name": "消费ETF汇添富",
+    "grp": "防御",
+    "chg": -0.27
+   },
+   {
+    "name": "恒生科技ETF华泰柏瑞",
+    "grp": "跨境",
+    "chg": -0.45
+   },
+   {
+    "name": "房地产ETF南方",
+    "grp": "地产金融",
+    "chg": -0.46
+   },
+   {
+    "name": "中证1000ETF南方",
+    "grp": "宽基",
+    "chg": -0.6
+   },
+   {
+    "name": "沪深300ETF华泰柏瑞",
+    "grp": "宽基",
+    "chg": -0.64
+   },
+   {
+    "name": "证券ETF国泰",
+    "grp": "地产金融",
+    "chg": -0.72
    },
    {
     "name": "上证50ETF华夏",
     "grp": "宽基",
-    "chg": 0.03
+    "chg": -0.76
+   },
+   {
+    "name": "中证500ETF南方",
+    "grp": "宽基",
+    "chg": -1.02
+   },
+   {
+    "name": "光伏ETF华泰柏瑞",
+    "grp": "制造",
+    "chg": -1.23
+   },
+   {
+    "name": "军工ETF国泰",
+    "grp": "科技",
+    "chg": -1.65
+   },
+   {
+    "name": "有色金属ETF南方",
+    "grp": "资源",
+    "chg": -2.01
+   },
+   {
+    "name": "纳指ETF国泰",
+    "grp": "跨境",
+    "chg": -2.47
+   },
+   {
+    "name": "人工智能ETF易方达",
+    "grp": "科技",
+    "chg": -2.52
+   },
+   {
+    "name": "日经ETF华夏",
+    "grp": "跨境",
+    "chg": -2.95
+   },
+   {
+    "name": "黄金ETF华安",
+    "grp": "商品",
+    "chg": -3.06
+   },
+   {
+    "name": "半导体ETF国联安",
+    "grp": "科技",
+    "chg": -3.35
    }
   ],
-  "median": 0.71,
-  "spread": 2.01,
+  "median": -0.72,
+  "spread": 3.78,
   "strong": [
-   "消费ETF汇添富",
-   2.04
+   "煤炭ETF国泰",
+   0.43
   ],
   "weak": [
-   "上证50ETF华夏",
-   0.03
+   "半导体ETF国联安",
+   -3.35
   ]
  },
  "reach": [
@@ -226,8 +240,6 @@
   "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests"
+  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
