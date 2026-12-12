@@ -1,103 +1,76 @@
 {
- "ts": "2026-12-11T12:14:54Z",
+ "ts": "2026-12-12T12:26:13Z",
  "gdelt": {
-  "semis": {
-   "now": 0.5624,
-   "ref": 0.1821,
-   "chg_pct": 208.8,
-   "points": 28,
+  "tsmc": {
+   "now": 0.1004,
+   "ref": 0.0202,
+   "chg_pct": 397.0,
+   "points": 27,
    "asof": "20261210T000000Z"
   },
-  "dedollar": {
-   "now": 0,
-   "ref": 0,
-   "chg_pct": null,
-   "points": 28,
-   "asof": "20261210T000000Z"
-  },
-  "taiwan": {
-   "now": 0.964,
-   "ref": 0.8699,
-   "chg_pct": 10.8,
-   "points": 28,
-   "asof": "20261210T000000Z"
-  },
-  "oil": {
-   "now": 0.1808,
-   "ref": 0.0607,
-   "chg_pct": 197.9,
-   "points": 28,
+  "ai": {
+   "now": 4.4186,
+   "ref": 4.0664,
+   "chg_pct": 8.7,
+   "points": 27,
    "asof": "20261210T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 24,
+   "count": 31,
    "titles": [
-    "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
-    "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-    "Eritreans flee to the mountains as military call-up intensifies",
+    "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+    "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "Gotye sues Doechii over sample from Somebody That I Used To Know",
+    "Napoleon sword sells for €3.16m but must remain permanently in France",
+    "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "Senate passes funding bill to avert US government shutdown",
+    "Eritrea threatens UK with 'reciprocal measures' over visa ban",
     "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-    "Internet-famous monkey Punch dies aged one",
-    "India-Bangladesh water treaty set to expire with no deal in sight",
-    "Canada has been quietly building its first ever foreign spy service, Carney says",
-    "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-    "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-    "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
-    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-    "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems"
+    "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+    "Punch, the internet-famous monkey, dies aged one at Japanese zoo"
    ]
   },
   "bbc_business": {
-   "count": 51,
+   "count": 54,
    "titles": [
+    "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "Jensen Huang was unsure if he had security clearance. How is that possible?",
     "UK economy stalls in October but overall growth robust",
     "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-    "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
     "From Christmas parties to leaving dos: Should you always go to work socials?",
     "Why packaging is becoming collectable",
+    "Oil price falls to lowest since August on US-Iran war peace hopes",
+    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+    "NHS contract with Palantir to cost three times original estimate",
+    "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
     "What GWR renationalisation means for passengers",
-    "Construction jobs shielded as visa rules tightened further",
-    "Who is Time Person of The Year Dario Amodei?",
-    "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-    "Royal Mail six-day delivery duty may need to change, regulator says",
-    "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal"
+    "Construction jobs shielded as visa rules tightened further"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
-    "Sections of huge medieval church are unearthed in Sudan",
-    "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
-    "In Gaza, I dream of tomatoes and baby clothes",
-    "Russian strikes kill at least 16, target key infrastructure across Ukraine",
-    "Reframing Morocco: Fatna’s Story",
-    "Jazz’s Keyonte George sinks Lakers in final second thriller – NBA roundup",
-    "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
-    "Infantino’s presidency rival Tashima says FIFA faces ‘final crossroads’",
-    "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
-    "Fury vs Joshua: Unhyped and years late, but ‘huge’ fight is finally here",
-    "US chip controls are alienating allies rather than containing China"
+    "Exiled Catalan separatist leader returns to Spain",
+    "‘Why have they cut aid?’ Hungry Yemenis struggle to feed families amid war",
+    "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+    "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
+    "Mourners pay tribute to Punch the lonely monkey in Japan",
+    "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
+    "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
+    "Pregnant woman and husband among six killed in Israeli attacks on Gaza",
+    "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
+    "Exclusive: The lawyer who fled Madagascar while fighting for her father",
+    "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
+    "India: When comedy is no laughing matter"
    ]
   },
   "un_news": {
-   "count": 30,
-   "titles": [
-    "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
-    "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-    "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-    "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-    "‘A minister of water without water’: UN conference closes with call for action, not just talk",
-    "Security Council LIVE: Afghanistan in the spotlight",
-    "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
-    "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
-    "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
-    "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
-    "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
-    "Civilian harm in Ukraine at highest level since early 2022, new report finds"
-   ]
+   "count": 0,
+   "titles": []
   }
  },
  "cn": {
@@ -237,9 +210,11 @@
   }
  ],
  "errors": {
-  "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests"
+  "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
+  "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
