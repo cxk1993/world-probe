@@ -1,76 +1,89 @@
 {
- "ts": "2026-12-12T12:26:13Z",
+ "ts": "2026-12-13T10:12:15Z",
  "gdelt": {
   "tsmc": {
-   "now": 0.1004,
-   "ref": 0.0202,
-   "chg_pct": 397.0,
-   "points": 27,
-   "asof": "20261210T000000Z"
+   "now": 0.274,
+   "ref": 0.0691,
+   "chg_pct": 296.5,
+   "points": 28,
+   "asof": "20261213T000000Z"
   },
-  "ai": {
-   "now": 4.4186,
-   "ref": 4.0664,
-   "chg_pct": 8.7,
-   "points": 27,
-   "asof": "20261210T000000Z"
+  "semis": {
+   "now": 0.274,
+   "ref": 0.587,
+   "chg_pct": -53.3,
+   "points": 28,
+   "asof": "20261213T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 31,
+   "count": 32,
    "titles": [
-    "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "Volunteers give mattresses and food to those displaced by Serbian blast",
+    "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+    "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+    "500 applications and no luck: A top student's battle to find a job in China",
+    "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+    "Escaped tiger recaptured alive in India after a week on loose",
+    "Belgium's prime minister resigns after failed budget negotiations",
     "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-    "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "Ex-Catalan president renews independence call after returning to Spain from exile",
+    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
     "Gotye sues Doechii over sample from Somebody That I Used To Know",
-    "Napoleon sword sells for €3.16m but must remain permanently in France",
-    "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-    "Senate passes funding bill to avert US government shutdown",
-    "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-    "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-    "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-    "Punch, the internet-famous monkey, dies aged one at Japanese zoo"
+    "Ryanair and Jet2 hit by data breach on 575,000 passengers"
    ]
   },
   "bbc_business": {
    "count": 54,
    "titles": [
+    "Palace warning over Andrew bankers' North Korea links",
+    "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+    "How to keep your parcels safe from thieves ahead of Christmas",
     "Ryanair and Jet2 hit by data breach on 575,000 passengers",
     "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "Why packaging is becoming collectable",
     "UK economy stalls in October but overall growth robust",
+    "Lego owner set to take over UK theme park giant",
     "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
     "From Christmas parties to leaving dos: Should you always go to work socials?",
-    "Why packaging is becoming collectable",
     "Oil price falls to lowest since August on US-Iran war peace hopes",
-    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-    "NHS contract with Palantir to cost three times original estimate",
-    "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
-    "What GWR renationalisation means for passengers",
-    "Construction jobs shielded as visa rules tightened further"
+    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Exiled Catalan separatist leader returns to Spain",
-    "‘Why have they cut aid?’ Hungry Yemenis struggle to feed families amid war",
-    "Catalan separatist Puigdemont returns to Spain after nine years of exile",
-    "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
-    "Mourners pay tribute to Punch the lonely monkey in Japan",
-    "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
-    "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
-    "Pregnant woman and husband among six killed in Israeli attacks on Gaza",
-    "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
-    "Exclusive: The lawyer who fled Madagascar while fighting for her father",
-    "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
-    "India: When comedy is no laughing matter"
+    "Escaped tiger captured after eight-day hunt in India",
+    "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
+    "Australia’s Mitch Marsh quits lengthy IPL to play five-week PSL instead",
+    "Photos: Drought and war leave Darfur struggling for survival",
+    "Teen female driver targeting Formula 1 history",
+    "US’s Vance tells CEOs that ‘era of globalism is over’",
+    "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+    "2026: The year in pictures",
+    "Escaped tiger captured in India after eight-day search",
+    "US Senator displays bomb casing decorated for Christmas",
+    "What the Houthis really want",
+    "Hezbollah supporters protest in Lebanon for 12th straight day"
    ]
   },
   "un_news": {
-   "count": 0,
-   "titles": []
+   "count": 30,
+   "titles": [
+    "Bringing war-torn Gaza’s historic Firas Market back to life",
+    "‘The world can change’: Children take centre stage as UNICEF turns 80",
+    "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+    "Security Council LIVE: Syria’s fragile progress",
+    "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+    "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+    "Ukraine: WHO delivers trauma kits amid spike in casualties",
+    "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+    "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+    "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+    "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+    "‘A minister of water without water’: UN conference closes with call for action, not just talk"
+   ]
   }
  },
  "cn": {
@@ -211,7 +224,7 @@
  ],
  "errors": {
   "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
-  "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
