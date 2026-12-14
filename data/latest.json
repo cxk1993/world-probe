@@ -1,208 +1,208 @@
 {
- "ts": "2026-12-13T10:12:15Z",
+ "ts": "2026-12-14T10:56:56Z",
  "gdelt": {
-  "tsmc": {
-   "now": 0.274,
-   "ref": 0.0691,
-   "chg_pct": 296.5,
-   "points": 28,
+  "ai": {
+   "now": 8.3562,
+   "ref": 5.6975,
+   "chg_pct": 46.7,
+   "points": 27,
    "asof": "20261213T000000Z"
   },
-  "semis": {
-   "now": 0.274,
-   "ref": 0.587,
-   "chg_pct": -53.3,
-   "points": 28,
+  "ceasefire": {
+   "now": 2.1918,
+   "ref": 0.4834,
+   "chg_pct": 353.4,
+   "points": 27,
    "asof": "20261213T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 32,
+   "count": 23,
    "titles": [
-    "Volunteers give mattresses and food to those displaced by Serbian blast",
-    "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-    "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-    "500 applications and no luck: A top student's battle to find a job in China",
-    "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-    "Escaped tiger recaptured alive in India after a week on loose",
-    "Belgium's prime minister resigns after failed budget negotiations",
-    "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-    "Ex-Catalan president renews independence call after returning to Spain from exile",
-    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-    "Gotye sues Doechii over sample from Somebody That I Used To Know",
-    "Ryanair and Jet2 hit by data breach on 575,000 passengers"
+    "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+    "Burnham says he will call out Putin if he joins G20 via video",
+    "Race to find survivors as dozens feared trapped in India coal mine",
+    "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+    "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+    "Trump to host new Israeli PM in Florida next week",
+    "India's biggest airline cancels more than 200 flights after Microsoft outage",
+    "Serbia explosion death toll rises to 14 as thousands still displaced",
+    "Somalia's national airline takes off again after 35 years on the ground",
+    "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+    "Journey drummer Deen Castronovo dies aged 62"
    ]
   },
   "bbc_business": {
    "count": 54,
    "titles": [
-    "Palace warning over Andrew bankers' North Korea links",
+    "BP agrees $3.6bn deal to exit North Sea after 60 years",
+    "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+    "Anthropic boss says 'we don't know how' AI models work",
+    "Should I ask my family to pay towards Christmas dinner?",
+    "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
     "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+    "Palace warning over Andrew bankers' North Korea links",
+    "Should India's bank customers be worried about their money?",
     "How to keep your parcels safe from thieves ahead of Christmas",
     "Ryanair and Jet2 hit by data breach on 575,000 passengers",
     "Jensen Huang was unsure if he had security clearance. How is that possible?",
-    "Why packaging is becoming collectable",
-    "UK economy stalls in October but overall growth robust",
-    "Lego owner set to take over UK theme park giant",
-    "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-    "From Christmas parties to leaving dos: Should you always go to work socials?",
-    "Oil price falls to lowest since August on US-Iran war peace hopes",
-    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales"
+    "UK economy stalls in October but overall growth robust"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Escaped tiger captured after eight-day hunt in India",
-    "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
-    "Australia’s Mitch Marsh quits lengthy IPL to play five-week PSL instead",
-    "Photos: Drought and war leave Darfur struggling for survival",
-    "Teen female driver targeting Formula 1 history",
-    "US’s Vance tells CEOs that ‘era of globalism is over’",
-    "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
-    "2026: The year in pictures",
-    "Escaped tiger captured in India after eight-day search",
-    "US Senator displays bomb casing decorated for Christmas",
-    "What the Houthis really want",
-    "Hezbollah supporters protest in Lebanon for 12th straight day"
+    "Why has Iran struck Kuwait’s airbase again?",
+    "UK accuses Russia of cyberattack on energy sector this summer",
+    "China earthquake kills at least 61: Why Gansu region is so vulnerable",
+    "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+    "China, Japan and South Korea bring competing interests to G20",
+    "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+    "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+    "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+    "Serbia bolsters security at military facilities following deadly blast",
+    "US Measles outbreak hits Amish community",
+    "Can you guess how oil, gold and the dollar moved in 2026?",
+    "Even the dead are not safe from settlers as Palestinian cemeteries attacked"
    ]
   },
   "un_news": {
    "count": 30,
    "titles": [
+    "Treating malnutrition, one child at a time in central Haiti",
+    "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
     "Bringing war-torn Gaza’s historic Firas Market back to life",
     "‘The world can change’: Children take centre stage as UNICEF turns 80",
-    "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+    "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
     "Security Council LIVE: Syria’s fragile progress",
     "DR Congo: Ebola cases top 13,000 as fighting hampers response",
     "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
     "Ukraine: WHO delivers trauma kits amid spike in casualties",
     "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
     "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-    "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-    "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-    "‘A minister of water without water’: UN conference closes with call for action, not just talk"
+    "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen"
    ]
   }
  },
  "cn": {
   "rows": [
    {
-    "name": "煤炭ETF国泰",
-    "grp": "资源",
-    "chg": 0.43
-   },
-   {
-    "name": "银行ETF华宝",
-    "grp": "地产金融",
-    "chg": 0.11
+    "name": "恒生科技ETF华泰柏瑞",
+    "grp": "跨境",
+    "chg": 2.28
    },
    {
     "name": "新能源车ETF华夏",
     "grp": "制造",
-    "chg": 0.08
-   },
-   {
-    "name": "十年国债ETF国泰",
-    "grp": "债券",
-    "chg": 0.03
-   },
-   {
-    "name": "医药ETF易方达",
-    "grp": "防御",
-    "chg": 0.0
-   },
-   {
-    "name": "消费ETF汇添富",
-    "grp": "防御",
-    "chg": -0.27
-   },
-   {
-    "name": "恒生科技ETF华泰柏瑞",
-    "grp": "跨境",
-    "chg": -0.45
-   },
-   {
-    "name": "房地产ETF南方",
-    "grp": "地产金融",
-    "chg": -0.46
-   },
-   {
-    "name": "中证1000ETF南方",
-    "grp": "宽基",
-    "chg": -0.6
-   },
-   {
-    "name": "沪深300ETF华泰柏瑞",
-    "grp": "宽基",
-    "chg": -0.64
-   },
-   {
-    "name": "证券ETF国泰",
-    "grp": "地产金融",
-    "chg": -0.72
-   },
-   {
-    "name": "上证50ETF华夏",
-    "grp": "宽基",
-    "chg": -0.76
-   },
-   {
-    "name": "中证500ETF南方",
-    "grp": "宽基",
-    "chg": -1.02
+    "chg": 2.15
    },
    {
     "name": "光伏ETF华泰柏瑞",
     "grp": "制造",
-    "chg": -1.23
-   },
-   {
-    "name": "军工ETF国泰",
-    "grp": "科技",
-    "chg": -1.65
-   },
-   {
-    "name": "有色金属ETF南方",
-    "grp": "资源",
-    "chg": -2.01
+    "chg": 1.86
    },
    {
     "name": "纳指ETF国泰",
     "grp": "跨境",
-    "chg": -2.47
-   },
-   {
-    "name": "人工智能ETF易方达",
-    "grp": "科技",
-    "chg": -2.52
-   },
-   {
-    "name": "日经ETF华夏",
-    "grp": "跨境",
-    "chg": -2.95
+    "chg": 1.8
    },
    {
     "name": "黄金ETF华安",
     "grp": "商品",
-    "chg": -3.06
+    "chg": 1.35
+   },
+   {
+    "name": "日经ETF华夏",
+    "grp": "跨境",
+    "chg": 1.24
+   },
+   {
+    "name": "煤炭ETF国泰",
+    "grp": "资源",
+    "chg": 1.19
+   },
+   {
+    "name": "有色金属ETF南方",
+    "grp": "资源",
+    "chg": 0.91
+   },
+   {
+    "name": "军工ETF国泰",
+    "grp": "科技",
+    "chg": 0.73
+   },
+   {
+    "name": "中证1000ETF南方",
+    "grp": "宽基",
+    "chg": 0.52
+   },
+   {
+    "name": "中证500ETF南方",
+    "grp": "宽基",
+    "chg": 0.49
+   },
+   {
+    "name": "消费ETF汇添富",
+    "grp": "防御",
+    "chg": 0.4
+   },
+   {
+    "name": "房地产ETF南方",
+    "grp": "地产金融",
+    "chg": 0.37
+   },
+   {
+    "name": "证券ETF国泰",
+    "grp": "地产金融",
+    "chg": 0.31
+   },
+   {
+    "name": "医药ETF易方达",
+    "grp": "防御",
+    "chg": 0.26
+   },
+   {
+    "name": "十年国债ETF国泰",
+    "grp": "债券",
+    "chg": 0.12
+   },
+   {
+    "name": "沪深300ETF华泰柏瑞",
+    "grp": "宽基",
+    "chg": 0.07
+   },
+   {
+    "name": "人工智能ETF易方达",
+    "grp": "科技",
+    "chg": 0.07
+   },
+   {
+    "name": "上证50ETF华夏",
+    "grp": "宽基",
+    "chg": -0.21
+   },
+   {
+    "name": "银行ETF华宝",
+    "grp": "地产金融",
+    "chg": -0.67
    },
    {
     "name": "半导体ETF国联安",
     "grp": "科技",
-    "chg": -3.35
+    "chg": -1.61
    }
   ],
-  "median": -0.72,
-  "spread": 3.78,
+  "median": 0.49,
+  "spread": 3.89,
   "strong": [
-   "煤炭ETF国泰",
-   0.43
+   "恒生科技ETF华泰柏瑞",
+   2.28
   ],
   "weak": [
    "半导体ETF国联安",
-   -3.35
+   -1.61
   ]
  },
  "reach": [
@@ -224,8 +224,8 @@
  ],
  "errors": {
   "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
-  "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
