@@ -1,137 +1,128 @@
 {
- "ts": "2026-12-14T10:56:56Z",
+ "ts": "2026-12-15T16:57:48Z",
  "gdelt": {
+  "tsmc": {
+   "now": 0.2286,
+   "ref": 0.1232,
+   "chg_pct": 85.6,
+   "points": 28,
+   "asof": "20261215T000000Z"
+  },
   "ai": {
-   "now": 8.3562,
-   "ref": 5.6975,
-   "chg_pct": 46.7,
-   "points": 27,
-   "asof": "20261213T000000Z"
+   "now": 4.0762,
+   "ref": 3.8663,
+   "chg_pct": 5.4,
+   "points": 28,
+   "asof": "20261215T000000Z"
+  },
+  "semis": {
+   "now": 0.7619,
+   "ref": 0.6007,
+   "chg_pct": 26.8,
+   "points": 28,
+   "asof": "20261215T000000Z"
   },
   "ceasefire": {
-   "now": 2.1918,
-   "ref": 0.4834,
-   "chg_pct": 353.4,
-   "points": 27,
-   "asof": "20261213T000000Z"
+   "now": 0.381,
+   "ref": 0.1694,
+   "chg_pct": 124.9,
+   "points": 28,
+   "asof": "20261215T000000Z"
+  },
+  "dedollar": {
+   "now": 0,
+   "ref": 0,
+   "chg_pct": null,
+   "points": 28,
+   "asof": "20261215T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 23,
+   "count": 25,
    "titles": [
-    "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-    "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-    "Burnham says he will call out Putin if he joins G20 via video",
-    "Race to find survivors as dozens feared trapped in India coal mine",
-    "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-    "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-    "Trump to host new Israeli PM in Florida next week",
-    "India's biggest airline cancels more than 200 flights after Microsoft outage",
-    "Serbia explosion death toll rises to 14 as thousands still displaced",
-    "Somalia's national airline takes off again after 35 years on the ground",
-    "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-    "Journey drummer Deen Castronovo dies aged 62"
+    "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+    "What's at stake as Trump and Xi meet for the fourth time this year?",
+    "Russia and Ukraine begin largest prisoner exchange of the war",
+    "Oklahoma town reels after police force quits following violent traffic stop",
+    "AfD premier plans office to organise 'remigration' from eastern German state",
+    "South Africa's top court strikes down rape law in landmark ruling on consent",
+    "Belgium confirms raids on houses linked to DR Congo president",
+    "Venezuela pardons more than 1,000 people detained over political protests",
+    "Three people injured after planes clip tails at JFK airport in New York",
+    "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+    "Top court asks for Air India crash report to be submitted confidentially",
+    "US star Dionne Warwick, 86, announces retirement from performing"
    ]
   },
   "bbc_business": {
-   "count": 54,
+   "count": 53,
    "titles": [
-    "BP agrees $3.6bn deal to exit North Sea after 60 years",
-    "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-    "Anthropic boss says 'we don't know how' AI models work",
-    "Should I ask my family to pay towards Christmas dinner?",
-    "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-    "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-    "Palace warning over Andrew bankers' North Korea links",
-    "Should India's bank customers be worried about their money?",
-    "How to keep your parcels safe from thieves ahead of Christmas",
-    "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-    "Jensen Huang was unsure if he had security clearance. How is that possible?",
-    "UK economy stalls in October but overall growth robust"
+    "Sainsbury's hit by data breach as spate of cyber incidents continues",
+    "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+    "Pay growth fails to outstrip price rises for first time in more than three years",
+    "Tesla's self-driving system approved for whole of EU",
+    "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+    "Will the Nvidia scandal help rival chip makers?",
+    "Water firms to cut bills by £209m over poor performance, Ofwat says",
+    "Car finance compensation scheme axed - how does it affect you?",
+    "UK electric vehicle sales target to be cut by government",
+    "Billionaire Warren Buffett leaves millions for longtime employees",
+    "First major redesign of euro banknotes revealed",
+    "US signs trade deals with Vietnam and India at G20"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Why has Iran struck Kuwait’s airbase again?",
-    "UK accuses Russia of cyberattack on energy sector this summer",
-    "China earthquake kills at least 61: Why Gansu region is so vulnerable",
-    "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
-    "China, Japan and South Korea bring competing interests to G20",
-    "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
-    "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
-    "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
-    "Serbia bolsters security at military facilities following deadly blast",
-    "US Measles outbreak hits Amish community",
-    "Can you guess how oil, gold and the dollar moved in 2026?",
-    "Even the dead are not safe from settlers as Palestinian cemeteries attacked"
+    "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
+    "Canada, Brazil announce launch of bilateral free trade deal negotiations",
+    "Stellantis cuts North American production amid vehicle backlog",
+    "Russia and Ukraine conduct largest prisoner swap of war",
+    "EU and Israel to reset ties as Kallas says new government ‘wants change’",
+    "Planes collide at JFK Airport, injuring three",
+    "Jerusalem Daily: Israel arrests 100 Palestinians including two journalists",
+    "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
+    "More than 50 injured in explosion at concert in Colombia",
+    "How Florida’s crackdown on CAIR could have consequences beyond US Muslims",
+    "Woman and child narrowly escape oncoming train in Australia",
+    "Israeli FM tells EU settler violence should be stopped"
    ]
   },
   "un_news": {
    "count": 30,
    "titles": [
+    "Child homicide rates in Latin America and Caribbean triple global average",
+    "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+    "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+    "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
+    "Security Council LIVE: Ukraine under fire",
+    "Escalating violence in Sudan’s Blue Nile displaces thousands",
+    "El Niño threatens more than 2 million children in Burundi",
+    "Serbia: UN official calls for investigation after deadly blast",
     "Treating malnutrition, one child at a time in central Haiti",
     "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
     "Bringing war-torn Gaza’s historic Firas Market back to life",
-    "‘The world can change’: Children take centre stage as UNICEF turns 80",
-    "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
-    "Security Council LIVE: Syria’s fragile progress",
-    "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-    "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
-    "Ukraine: WHO delivers trauma kits amid spike in casualties",
-    "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
-    "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-    "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen"
+    "‘The world can change’: Children take centre stage as UNICEF turns 80"
    ]
   }
  },
  "cn": {
   "rows": [
    {
-    "name": "恒生科技ETF华泰柏瑞",
-    "grp": "跨境",
-    "chg": 2.28
-   },
-   {
-    "name": "新能源车ETF华夏",
-    "grp": "制造",
-    "chg": 2.15
-   },
-   {
-    "name": "光伏ETF华泰柏瑞",
-    "grp": "制造",
-    "chg": 1.86
-   },
-   {
-    "name": "纳指ETF国泰",
-    "grp": "跨境",
-    "chg": 1.8
-   },
-   {
-    "name": "黄金ETF华安",
-    "grp": "商品",
-    "chg": 1.35
-   },
-   {
-    "name": "日经ETF华夏",
-    "grp": "跨境",
-    "chg": 1.24
+    "name": "半导体ETF国联安",
+    "grp": "科技",
+    "chg": 1.76
    },
    {
     "name": "煤炭ETF国泰",
     "grp": "资源",
-    "chg": 1.19
+    "chg": 0.59
    },
    {
-    "name": "有色金属ETF南方",
-    "grp": "资源",
-    "chg": 0.91
-   },
-   {
-    "name": "军工ETF国泰",
-    "grp": "科技",
-    "chg": 0.73
+    "name": "中证500ETF南方",
+    "grp": "宽基",
+    "chg": 0.53
    },
    {
     "name": "中证1000ETF南方",
@@ -139,77 +130,107 @@
     "chg": 0.52
    },
    {
-    "name": "中证500ETF南方",
-    "grp": "宽基",
-    "chg": 0.49
+    "name": "人工智能ETF易方达",
+    "grp": "科技",
+    "chg": 0.52
    },
    {
-    "name": "消费ETF汇添富",
-    "grp": "防御",
-    "chg": 0.4
-   },
-   {
-    "name": "房地产ETF南方",
-    "grp": "地产金融",
-    "chg": 0.37
-   },
-   {
-    "name": "证券ETF国泰",
-    "grp": "地产金融",
-    "chg": 0.31
-   },
-   {
-    "name": "医药ETF易方达",
-    "grp": "防御",
-    "chg": 0.26
+    "name": "新能源车ETF华夏",
+    "grp": "制造",
+    "chg": 0.16
    },
    {
     "name": "十年国债ETF国泰",
     "grp": "债券",
-    "chg": 0.12
+    "chg": 0.04
+   },
+   {
+    "name": "纳指ETF国泰",
+    "grp": "跨境",
+    "chg": -0.1
    },
    {
     "name": "沪深300ETF华泰柏瑞",
     "grp": "宽基",
-    "chg": 0.07
+    "chg": -0.12
    },
    {
-    "name": "人工智能ETF易方达",
-    "grp": "科技",
-    "chg": 0.07
+    "name": "黄金ETF华安",
+    "grp": "商品",
+    "chg": -0.15
    },
    {
-    "name": "上证50ETF华夏",
-    "grp": "宽基",
-    "chg": -0.21
+    "name": "有色金属ETF南方",
+    "grp": "资源",
+    "chg": -0.23
+   },
+   {
+    "name": "日经ETF华夏",
+    "grp": "跨境",
+    "chg": -0.36
    },
    {
     "name": "银行ETF华宝",
     "grp": "地产金融",
-    "chg": -0.67
+    "chg": -0.45
    },
    {
-    "name": "半导体ETF国联安",
+    "name": "证券ETF国泰",
+    "grp": "地产金融",
+    "chg": -0.52
+   },
+   {
+    "name": "军工ETF国泰",
     "grp": "科技",
-    "chg": -1.61
+    "chg": -0.62
+   },
+   {
+    "name": "上证50ETF华夏",
+    "grp": "宽基",
+    "chg": -0.63
+   },
+   {
+    "name": "光伏ETF华泰柏瑞",
+    "grp": "制造",
+    "chg": -0.76
+   },
+   {
+    "name": "消费ETF汇添富",
+    "grp": "防御",
+    "chg": -0.8
+   },
+   {
+    "name": "恒生科技ETF华泰柏瑞",
+    "grp": "跨境",
+    "chg": -0.89
+   },
+   {
+    "name": "医药ETF易方达",
+    "grp": "防御",
+    "chg": -1.03
+   },
+   {
+    "name": "房地产ETF南方",
+    "grp": "地产金融",
+    "chg": -1.1
    }
   ],
-  "median": 0.49,
-  "spread": 3.89,
+  "median": -0.23,
+  "spread": 2.86,
   "strong": [
-   "恒生科技ETF华泰柏瑞",
-   2.28
+   "半导体ETF国联安",
+   1.76
   ],
   "weak": [
-   "半导体ETF国联安",
-   -1.61
+   "房地产ETF南方",
+   -1.1
   ]
  },
  "reach": [
   {
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=test&mode=artlist&maxrecords=1&format=json",
-   "status": 429,
-   "err": "http"
+   "status": 200,
+   "bytes": 379
   },
   {
    "url": "https://worldmonitor.app/llms.txt",
@@ -223,10 +244,7 @@
   }
  ],
  "errors": {
-  "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
-  "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
  }
