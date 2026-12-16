@@ -1,236 +1,229 @@
 {
- "ts": "2026-12-15T16:57:48Z",
+ "ts": "2026-12-16T10:15:58Z",
  "gdelt": {
   "tsmc": {
-   "now": 0.2286,
-   "ref": 0.1232,
-   "chg_pct": 85.6,
+   "now": 0.2046,
+   "ref": 0.1004,
+   "chg_pct": 103.8,
    "points": 28,
-   "asof": "20261215T000000Z"
+   "asof": "20261216T000000Z"
   },
   "ai": {
-   "now": 4.0762,
-   "ref": 3.8663,
-   "chg_pct": 5.4,
+   "now": 4.6385,
+   "ref": 4.4186,
+   "chg_pct": 5.0,
    "points": 28,
-   "asof": "20261215T000000Z"
-  },
-  "semis": {
-   "now": 0.7619,
-   "ref": 0.6007,
-   "chg_pct": 26.8,
-   "points": 28,
-   "asof": "20261215T000000Z"
+   "asof": "20261216T000000Z"
   },
   "ceasefire": {
-   "now": 0.381,
-   "ref": 0.1694,
-   "chg_pct": 124.9,
+   "now": 0.2558,
+   "ref": 0.2812,
+   "chg_pct": -9.0,
    "points": 28,
-   "asof": "20261215T000000Z"
+   "asof": "20261216T000000Z"
   },
-  "dedollar": {
-   "now": 0,
-   "ref": 0,
-   "chg_pct": null,
+  "oil": {
+   "now": 0.2217,
+   "ref": 0.1808,
+   "chg_pct": 22.6,
    "points": 28,
-   "asof": "20261215T000000Z"
+   "asof": "20261216T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 25,
+   "count": 30,
    "titles": [
-    "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-    "What's at stake as Trump and Xi meet for the fourth time this year?",
+    "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "G20 exposes rifts between Trump and allies on Russia",
     "Russia and Ukraine begin largest prisoner exchange of the war",
-    "Oklahoma town reels after police force quits following violent traffic stop",
+    "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
     "AfD premier plans office to organise 'remigration' from eastern German state",
-    "South Africa's top court strikes down rape law in landmark ruling on consent",
+    "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+    "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+    "Israel and EU's top diplomats promise to repair strained relations",
+    "Oklahoma town reels after police force quits following violent traffic stop",
+    "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
     "Belgium confirms raids on houses linked to DR Congo president",
-    "Venezuela pardons more than 1,000 people detained over political protests",
-    "Three people injured after planes clip tails at JFK airport in New York",
-    "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-    "Top court asks for Air India crash report to be submitted confidentially",
-    "US star Dionne Warwick, 86, announces retirement from performing"
+    "South Africa's top court strikes down rape law in landmark ruling on consent"
    ]
   },
   "bbc_business": {
    "count": 53,
    "titles": [
+    "UK inflation rate remains at 3.6%",
+    "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+    "Government to propose £150 fee on all households to fund BBC",
+    "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+    "Tesco plans grocery deliveries by drone",
+    "Will the Nvidia scandal help rival chip makers?",
+    "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
     "Sainsbury's hit by data breach as spate of cyber incidents continues",
     "Millions of drivers face possible payment delays after car finance compensation scheme axed",
     "Pay growth fails to outstrip price rises for first time in more than three years",
-    "Tesla's self-driving system approved for whole of EU",
     "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
-    "Will the Nvidia scandal help rival chip makers?",
-    "Water firms to cut bills by £209m over poor performance, Ofwat says",
-    "Car finance compensation scheme axed - how does it affect you?",
-    "UK electric vehicle sales target to be cut by government",
-    "Billionaire Warren Buffett leaves millions for longtime employees",
-    "First major redesign of euro banknotes revealed",
-    "US signs trade deals with Vietnam and India at G20"
+    "Tesla's self-driving system approved for whole of EU"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
-    "Canada, Brazil announce launch of bilateral free trade deal negotiations",
-    "Stellantis cuts North American production amid vehicle backlog",
-    "Russia and Ukraine conduct largest prisoner swap of war",
-    "EU and Israel to reset ties as Kallas says new government ‘wants change’",
-    "Planes collide at JFK Airport, injuring three",
-    "Jerusalem Daily: Israel arrests 100 Palestinians including two journalists",
-    "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
-    "More than 50 injured in explosion at concert in Colombia",
-    "How Florida’s crackdown on CAIR could have consequences beyond US Muslims",
-    "Woman and child narrowly escape oncoming train in Australia",
-    "Israeli FM tells EU settler violence should be stopped"
+    "Tribal protesters demanding land and jobs storm India state parliament",
+    "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
+    "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+    "Japan’s yen continues slide, nearing low that triggered intervention",
+    "Why have sanctions failed to make Iran and Russia back down?",
+    "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
+    "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+    "Mapping the growing threats facing mosques across the US",
+    "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+    "Genocide is Israel’s crime, not Netanyahu’s alone",
+    "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
+    "How Europe’s Palestine allies have moved to normalise ties with Israel"
    ]
   },
   "un_news": {
    "count": 30,
    "titles": [
+    "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
+    "Cuba facing its ‘most difficult year’ in decades",
+    "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+    "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+    "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
+    "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
     "Child homicide rates in Latin America and Caribbean triple global average",
     "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
     "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
     "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
     "Security Council LIVE: Ukraine under fire",
-    "Escalating violence in Sudan’s Blue Nile displaces thousands",
-    "El Niño threatens more than 2 million children in Burundi",
-    "Serbia: UN official calls for investigation after deadly blast",
-    "Treating malnutrition, one child at a time in central Haiti",
-    "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
-    "Bringing war-torn Gaza’s historic Firas Market back to life",
-    "‘The world can change’: Children take centre stage as UNICEF turns 80"
+    "Escalating violence in Sudan’s Blue Nile displaces thousands"
    ]
   }
  },
  "cn": {
   "rows": [
    {
-    "name": "半导体ETF国联安",
+    "name": "人工智能ETF易方达",
     "grp": "科技",
-    "chg": 1.76
+    "chg": 2.06
    },
    {
     "name": "煤炭ETF国泰",
     "grp": "资源",
-    "chg": 0.59
-   },
-   {
-    "name": "中证500ETF南方",
-    "grp": "宽基",
-    "chg": 0.53
-   },
-   {
-    "name": "中证1000ETF南方",
-    "grp": "宽基",
-    "chg": 0.52
-   },
-   {
-    "name": "人工智能ETF易方达",
-    "grp": "科技",
-    "chg": 0.52
+    "chg": 2.0
    },
    {
     "name": "新能源车ETF华夏",
     "grp": "制造",
-    "chg": 0.16
-   },
-   {
-    "name": "十年国债ETF国泰",
-    "grp": "债券",
-    "chg": 0.04
-   },
-   {
-    "name": "纳指ETF国泰",
-    "grp": "跨境",
-    "chg": -0.1
-   },
-   {
-    "name": "沪深300ETF华泰柏瑞",
-    "grp": "宽基",
-    "chg": -0.12
-   },
-   {
-    "name": "黄金ETF华安",
-    "grp": "商品",
-    "chg": -0.15
-   },
-   {
-    "name": "有色金属ETF南方",
-    "grp": "资源",
-    "chg": -0.23
-   },
-   {
-    "name": "日经ETF华夏",
-    "grp": "跨境",
-    "chg": -0.36
-   },
-   {
-    "name": "银行ETF华宝",
-    "grp": "地产金融",
-    "chg": -0.45
-   },
-   {
-    "name": "证券ETF国泰",
-    "grp": "地产金融",
-    "chg": -0.52
-   },
-   {
-    "name": "军工ETF国泰",
-    "grp": "科技",
-    "chg": -0.62
-   },
-   {
-    "name": "上证50ETF华夏",
-    "grp": "宽基",
-    "chg": -0.63
+    "chg": 1.13
    },
    {
     "name": "光伏ETF华泰柏瑞",
     "grp": "制造",
-    "chg": -0.76
-   },
-   {
-    "name": "消费ETF汇添富",
-    "grp": "防御",
-    "chg": -0.8
-   },
-   {
-    "name": "恒生科技ETF华泰柏瑞",
-    "grp": "跨境",
-    "chg": -0.89
+    "chg": 0.61
    },
    {
     "name": "医药ETF易方达",
     "grp": "防御",
-    "chg": -1.03
+    "chg": 0.26
+   },
+   {
+    "name": "中证500ETF南方",
+    "grp": "宽基",
+    "chg": 0.21
+   },
+   {
+    "name": "沪深300ETF华泰柏瑞",
+    "grp": "宽基",
+    "chg": 0.15
+   },
+   {
+    "name": "半导体ETF国联安",
+    "grp": "科技",
+    "chg": 0.12
+   },
+   {
+    "name": "有色金属ETF南方",
+    "grp": "资源",
+    "chg": 0.08
+   },
+   {
+    "name": "十年国债ETF国泰",
+    "grp": "债券",
+    "chg": 0.02
+   },
+   {
+    "name": "上证50ETF华夏",
+    "grp": "宽基",
+    "chg": 0.0
+   },
+   {
+    "name": "银行ETF华宝",
+    "grp": "地产金融",
+    "chg": 0.0
+   },
+   {
+    "name": "中证1000ETF南方",
+    "grp": "宽基",
+    "chg": -0.04
+   },
+   {
+    "name": "日经ETF华夏",
+    "grp": "跨境",
+    "chg": -0.2
+   },
+   {
+    "name": "军工ETF国泰",
+    "grp": "科技",
+    "chg": -0.21
+   },
+   {
+    "name": "证券ETF国泰",
+    "grp": "地产金融",
+    "chg": -0.21
+   },
+   {
+    "name": "黄金ETF华安",
+    "grp": "商品",
+    "chg": -0.22
+   },
+   {
+    "name": "纳指ETF国泰",
+    "grp": "跨境",
+    "chg": -0.33
+   },
+   {
+    "name": "恒生科技ETF华泰柏瑞",
+    "grp": "跨境",
+    "chg": -0.9
    },
    {
     "name": "房地产ETF南方",
     "grp": "地产金融",
-    "chg": -1.1
+    "chg": -1.02
+   },
+   {
+    "name": "消费ETF汇添富",
+    "grp": "防御",
+    "chg": -1.88
    }
   ],
-  "median": -0.23,
-  "spread": 2.86,
+  "median": 0.0,
+  "spread": 3.94,
   "strong": [
-   "半导体ETF国联安",
-   1.76
+   "人工智能ETF易方达",
+   2.06
   ],
   "weak": [
-   "房地产ETF南方",
-   -1.1
+   "消费ETF汇添富",
+   -1.88
   ]
  },
  "reach": [
   {
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=test&mode=artlist&maxrecords=1&format=json",
-   "status": 200,
-   "bytes": 379
+   "status": 429,
+   "err": "http"
   },
   {
    "url": "https://worldmonitor.app/llms.txt",
@@ -245,7 +238,8 @@
  ],
  "errors": {
   "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
+  "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
