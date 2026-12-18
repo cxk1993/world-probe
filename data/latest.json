@@ -1,79 +1,224 @@
 {
- "ts": "2026-12-17T03:27:28Z",
+ "ts": "2026-12-18T02:38:05Z",
  "gdelt": {
-  "ceasefire": {
-   "now": 0.2672,
-   "ref": 0.2812,
-   "chg_pct": -5.0,
-   "points": 28,
+  "tsmc": {
+   "now": 0.167,
+   "ref": 0.1004,
+   "chg_pct": 66.3,
+   "points": 27,
    "asof": "20261216T000000Z"
   },
   "dedollar": {
    "now": 0,
    "ref": 0,
    "chg_pct": null,
-   "points": 28,
+   "points": 27,
+   "asof": "20261216T000000Z"
+  },
+  "taiwan": {
+   "now": 2.9834,
+   "ref": 0.964,
+   "chg_pct": 209.5,
+   "points": 27,
+   "asof": "20261216T000000Z"
+  },
+  "oil": {
+   "now": 0.167,
+   "ref": 0.1808,
+   "chg_pct": -7.6,
+   "points": 27,
    "asof": "20261216T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 28,
+   "count": 29,
    "titles": [
-    "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-    "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-    "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-    "US Supreme Court to review E Jean Carroll judgement against Trump",
-    "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-    "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-    "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-    "Florida couple charged after pet raccoon kills baby at nursery",
-    "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-    "Five dead after eating anthrax-infected hippo meat in Kenya",
-    "Latvian security guard jailed for spying for Russia",
-    "US prosecutors re-file child sex abuse charges against actor Timothy Busfield"
+    "New Epstein files bill becomes law after US Congress overrides Trump veto",
+    "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+    "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+    "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+    "Five countries first to receive cash from UN loss and damage climate fund",
+    "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+    "Sara Duterte ousted as Philippines vice-president and banned from politics",
+    "At least 13 killed by mudslide in Peruvian Andes",
+    "Sicily to offer €500 a month to stop young people leaving",
+    "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+    "Teacher fined for taping children's mouths in Swedish preschool class",
+    "Pilots were warned of bad weather before fatal Florida jet crash"
    ]
   },
   "bbc_business": {
    "count": 52,
    "titles": [
-    "Interest rate vote on knife-edge ahead of decision",
-    "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+    "Why some cyclists run red lights - and what could stop them",
+    "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+    "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+    "Crypto thefts soar past $9bn to new high, researchers say",
+    "Interest rates held at 4% in knife-edge vote but February rise possible",
+    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+    "Amazon versus Walmart – the race for faster delivery",
+    "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+    "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "What's happening to UK interest rates and what does it mean for mortgages?",
     "My £83 a year pension forecast was a shock - it's never too late to start saving",
-    "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-    "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-    "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-    "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-    "New BBC licence fee plan for every household set out by culture secretary",
-    "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-    "Travelodge criticised for ending bookings for rough sleepers",
-    "What is happening to UK prices?",
-    "Two arrested in fraud investigation at Evri"
+    "US lawmakers vote to ban Chinese vehicle sales until 2042"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "BBC to be funded by all UK households under reduced TV licence fee",
-    "Venezuelan shot by ICE sentenced to time served, faces deportation",
-    "France’s top court rejects Marine Le Pen’s graft case challenge",
-    "Far-right Tommy Robinson avoids jail for harassing journalists",
-    "Security Council fails to break deadlock over next UN secretary-general",
-    "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
-    "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-    "Israeli attack on UN troops raises questions over Syria mission",
-    "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
-    "Outrage after Israeli strike on UN facility in Syria kills four",
-    "Another miserable night in Gaza",
-    "Iran war live: Houthi attack on Saudi power plant causes limited outage"
+    "Rescue teams search for survivors after deadly landslide in Peru",
+    "Argentinian court eases house arrest conditions for ex-President Kirchner",
+    "Canada suggests Iran link to Toronto shootings, offers few details",
+    "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+    "Republicans defy Trump and override veto to release Epstein files",
+    "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+    "Egypt signs agreement with Board of Peace, Gaza body for police training",
+    "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+    "New climate fund approves first tranche of $84m for five countries",
+    "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+    "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+    "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist"
    ]
   },
   "un_news": {
-   "count": 0,
-   "titles": []
+   "count": 30,
+   "titles": [
+    "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+    "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+    "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+    "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+    "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+    "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+    "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+    "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+    "Security Council LIVE: How do we make peace last?",
+    "Ukraine: War and cold forced nearly 4 million to flee",
+    "Bhutan certified malaria-free by WHO",
+    "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President"
+   ]
   }
  },
- "cn": {},
+ "cn": {
+  "rows": [
+   {
+    "name": "纳指ETF国泰",
+    "grp": "跨境",
+    "chg": 2.18
+   },
+   {
+    "name": "医药ETF易方达",
+    "grp": "防御",
+    "chg": 1.05
+   },
+   {
+    "name": "半导体ETF国联安",
+    "grp": "科技",
+    "chg": 0.62
+   },
+   {
+    "name": "上证50ETF华夏",
+    "grp": "宽基",
+    "chg": 0.49
+   },
+   {
+    "name": "银行ETF华宝",
+    "grp": "地产金融",
+    "chg": 0.45
+   },
+   {
+    "name": "煤炭ETF国泰",
+    "grp": "资源",
+    "chg": 0.41
+   },
+   {
+    "name": "日经ETF华夏",
+    "grp": "跨境",
+    "chg": 0.39
+   },
+   {
+    "name": "消费ETF汇添富",
+    "grp": "防御",
+    "chg": 0.28
+   },
+   {
+    "name": "恒生科技ETF华泰柏瑞",
+    "grp": "跨境",
+    "chg": 0.23
+   },
+   {
+    "name": "沪深300ETF华泰柏瑞",
+    "grp": "宽基",
+    "chg": 0.22
+   },
+   {
+    "name": "人工智能ETF易方达",
+    "grp": "科技",
+    "chg": 0.0
+   },
+   {
+    "name": "军工ETF国泰",
+    "grp": "科技",
+    "chg": 0.0
+   },
+   {
+    "name": "黄金ETF华安",
+    "grp": "商品",
+    "chg": -0.01
+   },
+   {
+    "name": "证券ETF国泰",
+    "grp": "地产金融",
+    "chg": -0.1
+   },
+   {
+    "name": "十年国债ETF国泰",
+    "grp": "债券",
+    "chg": -0.11
+   },
+   {
+    "name": "有色金属ETF南方",
+    "grp": "资源",
+    "chg": -0.3
+   },
+   {
+    "name": "中证1000ETF南方",
+    "grp": "宽基",
+    "chg": -0.32
+   },
+   {
+    "name": "中证500ETF南方",
+    "grp": "宽基",
+    "chg": -0.35
+   },
+   {
+    "name": "新能源车ETF华夏",
+    "grp": "制造",
+    "chg": -0.4
+   },
+   {
+    "name": "光伏ETF华泰柏瑞",
+    "grp": "制造",
+    "chg": -0.77
+   },
+   {
+    "name": "房地产ETF南方",
+    "grp": "地产金融",
+    "chg": -0.94
+   }
+  ],
+  "median": 0.0,
+  "spread": 3.12,
+  "strong": [
+   "纳指ETF国泰",
+   2.18
+  ],
+  "weak": [
+   "房地产ETF南方",
+   -0.94
+  ]
+ },
  "reach": [
   {
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=test&mode=artlist&maxrecords=1&format=json",
@@ -93,11 +238,8 @@
  ],
  "errors": {
   "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests",
-  "cn": "HTTPError:HTTP Error 502: Bad Gateway"
+  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
