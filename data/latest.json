@@ -1,90 +1,80 @@
 {
- "ts": "2026-12-18T02:38:05Z",
+ "ts": "2026-12-19T02:30:30Z",
  "gdelt": {
-  "tsmc": {
-   "now": 0.167,
-   "ref": 0.1004,
-   "chg_pct": 66.3,
-   "points": 27,
-   "asof": "20261216T000000Z"
-  },
-  "dedollar": {
-   "now": 0,
-   "ref": 0,
-   "chg_pct": null,
-   "points": 27,
-   "asof": "20261216T000000Z"
-  },
-  "taiwan": {
-   "now": 2.9834,
-   "ref": 0.964,
-   "chg_pct": 209.5,
-   "points": 27,
-   "asof": "20261216T000000Z"
+  "ceasefire": {
+   "now": 0.4484,
+   "ref": 0.9159,
+   "chg_pct": -51.0,
+   "points": 28,
+   "asof": "20261219T000000Z"
   },
   "oil": {
-   "now": 0.167,
-   "ref": 0.1808,
-   "chg_pct": -7.6,
-   "points": 27,
-   "asof": "20261216T000000Z"
+   "now": 0.0997,
+   "ref": 0.0286,
+   "chg_pct": 248.6,
+   "points": 28,
+   "asof": "20261219T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 29,
+   "count": 22,
    "titles": [
-    "New Epstein files bill becomes law after US Congress overrides Trump veto",
-    "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-    "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-    "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-    "Five countries first to receive cash from UN loss and damage climate fund",
-    "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-    "Sara Duterte ousted as Philippines vice-president and banned from politics",
-    "At least 13 killed by mudslide in Peruvian Andes",
-    "Sicily to offer €500 a month to stop young people leaving",
-    "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-    "Teacher fined for taping children's mouths in Swedish preschool class",
-    "Pilots were warned of bad weather before fatal Florida jet crash"
+    "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+    "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+    "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+    "UN peacekeepers to phase out Lebanon withdrawal over next year",
+    "Justin Timberlake tells documentary he was abused as a toddler",
+    "German states back commission to assess possible ban on far-right AfD",
+    "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+    "At least 15 migrants dead as dinghy hits rocks off Italian island",
+    "US man who faced nine execution dates told by judge he can walk free from court"
    ]
   },
   "bbc_business": {
-   "count": 52,
+   "count": 49,
    "titles": [
+    "Cartel of building firms overcharged for schools and hospitals, regulator says",
+    "Huge demand for Grand Theft Auto VI drives up shop sales",
     "Why some cyclists run red lights - and what could stop them",
-    "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-    "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-    "Crypto thefts soar past $9bn to new high, researchers say",
-    "Interest rates held at 4% in knife-edge vote but February rise possible",
-    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+    "We have never seen this many cyber-attacks. This is why they're happening",
+    "Japan lifts interest rate again, ending the year with most hikes since 1989",
     "Amazon versus Walmart – the race for faster delivery",
-    "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-    "TikTok fined €1.9bn and told to stop 'addictive features'",
-    "What's happening to UK interest rates and what does it mean for mortgages?",
-    "My £83 a year pension forecast was a shock - it's never too late to start saving",
-    "US lawmakers vote to ban Chinese vehicle sales until 2042"
+    "Can the Avengers assemble more job opportunities in the UK's film industry?",
+    "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+    "Crypto thefts soar past $9bn to new high, researchers say",
+    "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+    "Interest rates held at 4% in knife-edge vote but February rise possible",
+    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Rescue teams search for survivors after deadly landslide in Peru",
-    "Argentinian court eases house arrest conditions for ex-President Kirchner",
-    "Canada suggests Iran link to Toronto shootings, offers few details",
-    "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
-    "Republicans defy Trump and override veto to release Epstein files",
-    "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
-    "Egypt signs agreement with Board of Peace, Gaza body for police training",
-    "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-    "New climate fund approves first tranche of $84m for five countries",
-    "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-    "Tunisians march against Saied on Arab Spring’s 16th anniversary",
-    "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist"
+    "Belgian inmates stage prison break worthy of cinema",
+    "Death toll from mudslide in Peruvian Andes rises to 21",
+    "Trump threatens to pull US troops in meeting with South Korean leader",
+    "Chile firefighters, forestry workers get long jail terms for fatal arson",
+    "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+    "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+    "Canada’s commitment to international law stops at Palestine",
+    "Sara Duterte’s impeachment is no victory for Philippine democracy",
+    "Drones hit three ships off Romania, leaving one captain missing",
+    "Mourners honour Brooklyn subway station assault victim “Jacky”",
+    "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+    "How UNESCO’s intangible heritage list became a political flashpoint"
    ]
   },
   "un_news": {
    "count": 30,
    "titles": [
+    "Internet Governance Forum closes with call for inclusive, accountable AI",
+    "Guterres urges continued UN reform as he presents final UN80 progress report",
+    "Afghanistan: ‘More and more children are going to die’ as clinics close",
+    "Anti-migrant sentiment growing worldwide: IOM chief",
     "Security Council LIVE: Bringing peacekeepers’ killers to justice",
     "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
     "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
@@ -92,11 +82,7 @@
     "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
     "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
     "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-    "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-    "Security Council LIVE: How do we make peace last?",
-    "Ukraine: War and cold forced nearly 4 million to flee",
-    "Bhutan certified malaria-free by WHO",
-    "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President"
+    "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’"
    ]
   }
  },
@@ -105,32 +91,27 @@
    {
     "name": "纳指ETF国泰",
     "grp": "跨境",
-    "chg": 2.18
+    "chg": 1.76
    },
    {
     "name": "医药ETF易方达",
     "grp": "防御",
-    "chg": 1.05
-   },
-   {
-    "name": "半导体ETF国联安",
-    "grp": "科技",
-    "chg": 0.62
-   },
-   {
-    "name": "上证50ETF华夏",
-    "grp": "宽基",
-    "chg": 0.49
+    "chg": 0.79
    },
    {
     "name": "银行ETF华宝",
     "grp": "地产金融",
-    "chg": 0.45
+    "chg": 0.56
    },
    {
-    "name": "煤炭ETF国泰",
-    "grp": "资源",
-    "chg": 0.41
+    "name": "消费ETF汇添富",
+    "grp": "防御",
+    "chg": 0.55
+   },
+   {
+    "name": "上证50ETF华夏",
+    "grp": "宽基",
+    "chg": 0.53
    },
    {
     "name": "日经ETF华夏",
@@ -138,14 +119,9 @@
     "chg": 0.39
    },
    {
-    "name": "消费ETF汇添富",
-    "grp": "防御",
-    "chg": 0.28
-   },
-   {
-    "name": "恒生科技ETF华泰柏瑞",
-    "grp": "跨境",
-    "chg": 0.23
+    "name": "煤炭ETF国泰",
+    "grp": "资源",
+    "chg": 0.33
    },
    {
     "name": "沪深300ETF华泰柏瑞",
@@ -153,70 +129,80 @@
     "chg": 0.22
    },
    {
-    "name": "人工智能ETF易方达",
-    "grp": "科技",
-    "chg": 0.0
-   },
-   {
-    "name": "军工ETF国泰",
-    "grp": "科技",
-    "chg": 0.0
-   },
-   {
-    "name": "黄金ETF华安",
-    "grp": "商品",
-    "chg": -0.01
+    "name": "十年国债ETF国泰",
+    "grp": "债券",
+    "chg": -0.12
    },
    {
     "name": "证券ETF国泰",
     "grp": "地产金融",
-    "chg": -0.1
+    "chg": -0.21
    },
    {
-    "name": "十年国债ETF国泰",
-    "grp": "债券",
-    "chg": -0.11
+    "name": "半导体ETF国联安",
+    "grp": "科技",
+    "chg": -0.37
    },
    {
     "name": "有色金属ETF南方",
     "grp": "资源",
-    "chg": -0.3
+    "chg": -0.37
    },
    {
-    "name": "中证1000ETF南方",
-    "grp": "宽基",
-    "chg": -0.32
+    "name": "黄金ETF华安",
+    "grp": "商品",
+    "chg": -0.45
+   },
+   {
+    "name": "军工ETF国泰",
+    "grp": "科技",
+    "chg": -0.63
+   },
+   {
+    "name": "恒生科技ETF华泰柏瑞",
+    "grp": "跨境",
+    "chg": -0.9
    },
    {
     "name": "中证500ETF南方",
     "grp": "宽基",
-    "chg": -0.35
+    "chg": -1.03
+   },
+   {
+    "name": "中证1000ETF南方",
+    "grp": "宽基",
+    "chg": -1.22
    },
    {
     "name": "新能源车ETF华夏",
     "grp": "制造",
-    "chg": -0.4
-   },
-   {
-    "name": "光伏ETF华泰柏瑞",
-    "grp": "制造",
-    "chg": -0.77
+    "chg": -1.37
    },
    {
     "name": "房地产ETF南方",
     "grp": "地产金融",
-    "chg": -0.94
+    "chg": -1.41
+   },
+   {
+    "name": "人工智能ETF易方达",
+    "grp": "科技",
+    "chg": -1.5
+   },
+   {
+    "name": "光伏ETF华泰柏瑞",
+    "grp": "制造",
+    "chg": -1.54
    }
   ],
-  "median": 0.0,
-  "spread": 3.12,
+  "median": -0.37,
+  "spread": 3.3,
   "strong": [
    "纳指ETF国泰",
-   2.18
+   1.76
   ],
   "weak": [
-   "房地产ETF南方",
-   -0.94
+   "光伏ETF华泰柏瑞",
+   -1.54
   ]
  },
  "reach": [
@@ -232,14 +218,16 @@
   },
   {
    "url": "https://www.reuters.com/",
-   "status": 401,
+   "status": 403,
    "err": "http"
   }
  ],
  "errors": {
-  "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
+  "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests"
+  "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
