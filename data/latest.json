@@ -1,18 +1,32 @@
 {
- "ts": "2026-12-19T02:30:30Z",
+ "ts": "2026-12-20T02:14:27Z",
  "gdelt": {
-  "ceasefire": {
-   "now": 0.4484,
-   "ref": 0.9159,
-   "chg_pct": -51.0,
-   "points": 28,
+  "ai": {
+   "now": 3.986,
+   "ref": 3.4917,
+   "chg_pct": 14.2,
+   "points": 27,
    "asof": "20261219T000000Z"
   },
-  "oil": {
-   "now": 0.0997,
-   "ref": 0.0286,
-   "chg_pct": 248.6,
-   "points": 28,
+  "semis": {
+   "now": 0.4983,
+   "ref": 0.2576,
+   "chg_pct": 93.4,
+   "points": 27,
+   "asof": "20261219T000000Z"
+  },
+  "dedollar": {
+   "now": 0,
+   "ref": 0,
+   "chg_pct": null,
+   "points": 27,
+   "asof": "20261219T000000Z"
+  },
+  "taiwan": {
+   "now": 2.9397,
+   "ref": 1.9462,
+   "chg_pct": 51.0,
+   "points": 27,
    "asof": "20261219T000000Z"
   }
  },
@@ -20,18 +34,18 @@
   "bbc_world": {
    "count": 22,
    "titles": [
-    "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+    "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "Anglo American copper mine in Chile ordered to suspend operations after spill",
+    "US says thousands of Somali refugees could be deported",
+    "Fiji extends state of disaster as El Niño fuels severe drought",
+    "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+    "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
     "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-    "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-    "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-    "UN peacekeepers to phase out Lebanon withdrawal over next year",
-    "Justin Timberlake tells documentary he was abused as a toddler",
-    "German states back commission to assess possible ban on far-right AfD",
-    "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-    "At least 15 migrants dead as dinghy hits rocks off Italian island",
-    "US man who faced nine execution dates told by judge he can walk free from court"
+    "Sydney to host William's environmental Earthshot Prize in 2027",
+    "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+    "I make unsettling, spiky outfits out of the tools I used as a child labourer"
    ]
   },
   "bbc_business": {
@@ -54,36 +68,23 @@
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Belgian inmates stage prison break worthy of cinema",
-    "Death toll from mudslide in Peruvian Andes rises to 21",
-    "Trump threatens to pull US troops in meeting with South Korean leader",
-    "Chile firefighters, forestry workers get long jail terms for fatal arson",
-    "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-    "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-    "Canada’s commitment to international law stops at Palestine",
-    "Sara Duterte’s impeachment is no victory for Philippine democracy",
-    "Drones hit three ships off Romania, leaving one captain missing",
-    "Mourners honour Brooklyn subway station assault victim “Jacky”",
-    "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-    "How UNESCO’s intangible heritage list became a political flashpoint"
+    "13 year old Iranian girl invades pitch to hug favourite player",
+    "Why are US servicemen leaving the military?",
+    "Iraqi militias protest government disarmament order",
+    "Jordan to execute three men for deadly church attack, state media say",
+    "Cuban president warns of ‘Hell on Earth’ if US invades",
+    "Anti-govt protests erupt in Israel",
+    "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+    "Why has Nigeria’s national power grid crashed again?",
+    "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+    "Iran claims the US is arming dissidents. Is it true?",
+    "UN set for caretaker leader: Here’s what we know",
+    "Arsenal vs Manchester United: Premier League – teams, prediction, lineups"
    ]
   },
   "un_news": {
-   "count": 30,
-   "titles": [
-    "Internet Governance Forum closes with call for inclusive, accountable AI",
-    "Guterres urges continued UN reform as he presents final UN80 progress report",
-    "Afghanistan: ‘More and more children are going to die’ as clinics close",
-    "Anti-migrant sentiment growing worldwide: IOM chief",
-    "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-    "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-    "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-    "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-    "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-    "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-    "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-    "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’"
-   ]
+   "count": 0,
+   "titles": []
   }
  },
  "cn": {
@@ -218,16 +219,14 @@
   },
   {
    "url": "https://www.reuters.com/",
-   "status": 403,
+   "status": 401,
    "err": "http"
   }
  ],
  "errors": {
   "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
   "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests"
+  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
