@@ -1,209 +1,222 @@
 {
- "ts": "2026-12-20T02:14:27Z",
+ "ts": "2026-12-21T02:30:45Z",
  "gdelt": {
-  "ai": {
-   "now": 3.986,
-   "ref": 3.4917,
-   "chg_pct": 14.2,
-   "points": 27,
-   "asof": "20261219T000000Z"
-  },
   "semis": {
-   "now": 0.4983,
-   "ref": 0.2576,
-   "chg_pct": 93.4,
+   "now": 0,
+   "ref": 0.2134,
+   "chg_pct": -100.0,
    "points": 27,
-   "asof": "20261219T000000Z"
+   "asof": "20261220T000000Z"
   },
   "dedollar": {
    "now": 0,
    "ref": 0,
    "chg_pct": null,
    "points": 27,
-   "asof": "20261219T000000Z"
+   "asof": "20261220T000000Z"
   },
   "taiwan": {
-   "now": 2.9397,
-   "ref": 1.9462,
-   "chg_pct": 51.0,
+   "now": 0.5969,
+   "ref": 0.7112,
+   "chg_pct": -16.1,
    "points": 27,
-   "asof": "20261219T000000Z"
+   "asof": "20261220T000000Z"
+  },
+  "oil": {
+   "now": 0.0284,
+   "ref": 0.0711,
+   "chg_pct": -60.1,
+   "points": 27,
+   "asof": "20261220T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
    "count": 22,
    "titles": [
-    "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+    "Serbia seeks international help to investigate factory explosion",
+    "Maldives says it has documents showing historic claim to Chagos Islands",
+    "Jordan executes three men over deadly church shooting",
+    "Iran bans sale of GTA 6 over violence and nudity",
+    "Vance calls out hecklers as he's booed at conservative conference",
+    "Australia's Home Affairs department hit in latest wave of cyber-attacks",
     "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-    "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-    "Anglo American copper mine in Chile ordered to suspend operations after spill",
-    "US says thousands of Somali refugees could be deported",
-    "Fiji extends state of disaster as El Niño fuels severe drought",
-    "Dune distributor apologises for costume designer's comments after China premiere cancelled",
     "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-    "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "Sydney to host William's environmental Earthshot Prize in 2027",
-    "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-    "I make unsettling, spiky outfits out of the tools I used as a child labourer"
+    "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
    ]
   },
   "bbc_business": {
    "count": 49,
    "titles": [
+    "I asked an AI bot to make my phone calls. Here's what happened",
+    "Iran bans sale of GTA 6 over violence and nudity",
     "Cartel of building firms overcharged for schools and hospitals, regulator says",
     "Huge demand for Grand Theft Auto VI drives up shop sales",
     "Why some cyclists run red lights - and what could stop them",
+    "Amazon versus Walmart – the race for faster delivery",
     "We have never seen this many cyber-attacks. This is why they're happening",
     "Japan lifts interest rate again, ending the year with most hikes since 1989",
-    "Amazon versus Walmart – the race for faster delivery",
     "Can the Avengers assemble more job opportunities in the UK's film industry?",
     "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
     "Crypto thefts soar past $9bn to new high, researchers say",
-    "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-    "Interest rates held at 4% in knife-edge vote but February rise possible",
-    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing"
+    "Housing, health and welfare: BBC reporters on what PM's plan means for you"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "13 year old Iranian girl invades pitch to hug favourite player",
-    "Why are US servicemen leaving the military?",
-    "Iraqi militias protest government disarmament order",
-    "Jordan to execute three men for deadly church attack, state media say",
-    "Cuban president warns of ‘Hell on Earth’ if US invades",
-    "Anti-govt protests erupt in Israel",
-    "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-    "Why has Nigeria’s national power grid crashed again?",
-    "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-    "Iran claims the US is arming dissidents. Is it true?",
-    "UN set for caretaker leader: Here’s what we know",
-    "Arsenal vs Manchester United: Premier League – teams, prediction, lineups"
+    "US Senate passes chip export controls amid Nvidia scandal",
+    "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+    "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+    "Cyberattack targets Libya’s government websites, disrupts services",
+    "Why Mahamid Arabs are fleeing Niger for Nigeria",
+    "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+    "Students narrowly escape university fire in Hama, Syria",
+    "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+    "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+    "Indian mine blast death toll rises to 50 as rescue enters final phase",
+    "What will the end of the UN mission in Lebanon mean?",
+    "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war"
    ]
   },
   "un_news": {
-   "count": 0,
-   "titles": []
+   "count": 30,
+   "titles": [
+    "The courage to speak out and defend human rights",
+    "Deepfakes: When proving the truth becomes harder than creating a lie",
+    "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+    "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+    "Internet Governance Forum closes with call for inclusive, accountable AI",
+    "Guterres urges continued UN reform as he presents final UN80 progress report",
+    "Afghanistan: ‘More and more children are going to die’ as clinics close",
+    "Anti-migrant sentiment growing worldwide: IOM chief",
+    "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+    "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+    "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+    "UN rights chief warns of humanitarian catastrophe in besieged Taiz"
+   ]
   }
  },
  "cn": {
   "rows": [
    {
-    "name": "纳指ETF国泰",
+    "name": "恒生科技ETF华泰柏瑞",
     "grp": "跨境",
-    "chg": 1.76
-   },
-   {
-    "name": "医药ETF易方达",
-    "grp": "防御",
-    "chg": 0.79
-   },
-   {
-    "name": "银行ETF华宝",
-    "grp": "地产金融",
-    "chg": 0.56
-   },
-   {
-    "name": "消费ETF汇添富",
-    "grp": "防御",
-    "chg": 0.55
-   },
-   {
-    "name": "上证50ETF华夏",
-    "grp": "宽基",
-    "chg": 0.53
-   },
-   {
-    "name": "日经ETF华夏",
-    "grp": "跨境",
-    "chg": 0.39
-   },
-   {
-    "name": "煤炭ETF国泰",
-    "grp": "资源",
-    "chg": 0.33
-   },
-   {
-    "name": "沪深300ETF华泰柏瑞",
-    "grp": "宽基",
-    "chg": 0.22
-   },
-   {
-    "name": "十年国债ETF国泰",
-    "grp": "债券",
-    "chg": -0.12
-   },
-   {
-    "name": "证券ETF国泰",
-    "grp": "地产金融",
-    "chg": -0.21
-   },
-   {
-    "name": "半导体ETF国联安",
-    "grp": "科技",
-    "chg": -0.37
-   },
-   {
-    "name": "有色金属ETF南方",
-    "grp": "资源",
-    "chg": -0.37
-   },
-   {
-    "name": "黄金ETF华安",
-    "grp": "商品",
-    "chg": -0.45
+    "chg": 2.51
    },
    {
     "name": "军工ETF国泰",
     "grp": "科技",
-    "chg": -0.63
+    "chg": 2.22
    },
    {
-    "name": "恒生科技ETF华泰柏瑞",
+    "name": "纳指ETF国泰",
     "grp": "跨境",
-    "chg": -0.9
-   },
-   {
-    "name": "中证500ETF南方",
-    "grp": "宽基",
-    "chg": -1.03
+    "chg": 2.0
    },
    {
     "name": "中证1000ETF南方",
     "grp": "宽基",
-    "chg": -1.22
-   },
-   {
-    "name": "新能源车ETF华夏",
-    "grp": "制造",
-    "chg": -1.37
-   },
-   {
-    "name": "房地产ETF南方",
-    "grp": "地产金融",
-    "chg": -1.41
-   },
-   {
-    "name": "人工智能ETF易方达",
-    "grp": "科技",
-    "chg": -1.5
+    "chg": 1.64
    },
    {
     "name": "光伏ETF华泰柏瑞",
     "grp": "制造",
-    "chg": -1.54
+    "chg": 1.57
+   },
+   {
+    "name": "日经ETF华夏",
+    "grp": "跨境",
+    "chg": 1.52
+   },
+   {
+    "name": "新能源车ETF华夏",
+    "grp": "制造",
+    "chg": 1.31
+   },
+   {
+    "name": "人工智能ETF易方达",
+    "grp": "科技",
+    "chg": 1.23
+   },
+   {
+    "name": "中证500ETF南方",
+    "grp": "宽基",
+    "chg": 1.01
+   },
+   {
+    "name": "房地产ETF南方",
+    "grp": "地产金融",
+    "chg": 0.57
+   },
+   {
+    "name": "证券ETF国泰",
+    "grp": "地产金融",
+    "chg": 0.52
+   },
+   {
+    "name": "银行ETF华宝",
+    "grp": "地产金融",
+    "chg": 0.11
+   },
+   {
+    "name": "煤炭ETF国泰",
+    "grp": "资源",
+    "chg": 0.08
+   },
+   {
+    "name": "医药ETF易方达",
+    "grp": "防御",
+    "chg": 0.0
+   },
+   {
+    "name": "十年国债ETF国泰",
+    "grp": "债券",
+    "chg": -0.02
+   },
+   {
+    "name": "上证50ETF华夏",
+    "grp": "宽基",
+    "chg": -0.11
+   },
+   {
+    "name": "半导体ETF国联安",
+    "grp": "科技",
+    "chg": -0.12
+   },
+   {
+    "name": "沪深300ETF华泰柏瑞",
+    "grp": "宽基",
+    "chg": -0.2
+   },
+   {
+    "name": "黄金ETF华安",
+    "grp": "商品",
+    "chg": -0.41
+   },
+   {
+    "name": "有色金属ETF南方",
+    "grp": "资源",
+    "chg": -0.98
+   },
+   {
+    "name": "消费ETF汇添富",
+    "grp": "防御",
+    "chg": -1.23
    }
   ],
-  "median": -0.37,
-  "spread": 3.3,
+  "median": 0.52,
+  "spread": 3.74,
   "strong": [
-   "纳指ETF国泰",
-   1.76
+   "恒生科技ETF华泰柏瑞",
+   2.51
   ],
   "weak": [
-   "光伏ETF华泰柏瑞",
-   -1.54
+   "消费ETF汇添富",
+   -1.23
   ]
  },
  "reach": [
@@ -226,7 +239,7 @@
  "errors": {
   "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
   "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
+  "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
