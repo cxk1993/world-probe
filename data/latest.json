@@ -1,222 +1,188 @@
 {
- "ts": "2026-12-21T02:30:45Z",
+ "ts": "2026-12-22T04:04:58Z",
  "gdelt": {
-  "semis": {
-   "now": 0,
-   "ref": 0.2134,
-   "chg_pct": -100.0,
-   "points": 27,
-   "asof": "20261220T000000Z"
-  },
   "dedollar": {
    "now": 0,
    "ref": 0,
    "chg_pct": null,
-   "points": 27,
-   "asof": "20261220T000000Z"
-  },
-  "taiwan": {
-   "now": 0.5969,
-   "ref": 0.7112,
-   "chg_pct": -16.1,
-   "points": 27,
-   "asof": "20261220T000000Z"
-  },
-  "oil": {
-   "now": 0.0284,
-   "ref": 0.0711,
-   "chg_pct": -60.1,
-   "points": 27,
-   "asof": "20261220T000000Z"
+   "points": 28,
+   "asof": "20261222T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 22,
+   "count": 37,
    "titles": [
-    "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-    "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-    "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-    "Serbia seeks international help to investigate factory explosion",
-    "Maldives says it has documents showing historic claim to Chagos Islands",
-    "Jordan executes three men over deadly church shooting",
-    "Iran bans sale of GTA 6 over violence and nudity",
-    "Vance calls out hecklers as he's booed at conservative conference",
-    "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-    "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-    "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-    "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
+    "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "Ukrainians in 'tormented city' see life upended by Russian strikes",
+    "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+    "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+    "Two polar bears killed in Iceland after rare sighting in country",
+    "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+    "Greenland's PM says plan made in case he was seized by US",
+    "Why Canada is asking citizens to keep cash on hand",
+    "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "European investigators to help Serbia establish cause of deadly explosion",
+    "Four Seasons singer Frankie Valli dies aged 92",
+    "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic"
    ]
   },
   "bbc_business": {
    "count": 49,
    "titles": [
+    "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "US passes bill to ban prediction market bets on death and war",
+    "'They could end up being your boss': The risks and rewards of workplace romances",
+    "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+    "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "We're optimistic about the new Spanish government",
+    "'Dunesday' helps smash US box office record with $465m weekend",
+    "South East Water shareholders exploring possible sale",
+    "Controversial park homes fee could be scrapped",
     "I asked an AI bot to make my phone calls. Here's what happened",
-    "Iran bans sale of GTA 6 over violence and nudity",
-    "Cartel of building firms overcharged for schools and hospitals, regulator says",
-    "Huge demand for Grand Theft Auto VI drives up shop sales",
-    "Why some cyclists run red lights - and what could stop them",
-    "Amazon versus Walmart – the race for faster delivery",
-    "We have never seen this many cyber-attacks. This is why they're happening",
-    "Japan lifts interest rate again, ending the year with most hikes since 1989",
-    "Can the Avengers assemble more job opportunities in the UK's film industry?",
-    "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-    "Crypto thefts soar past $9bn to new high, researchers say",
-    "Housing, health and welfare: BBC reporters on what PM's plan means for you"
+    "Iran bans sale of GTA 6 over violence and nudity"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "US Senate passes chip export controls amid Nvidia scandal",
-    "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-    "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-    "Cyberattack targets Libya’s government websites, disrupts services",
-    "Why Mahamid Arabs are fleeing Niger for Nigeria",
-    "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-    "Students narrowly escape university fire in Hama, Syria",
-    "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-    "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
-    "Indian mine blast death toll rises to 50 as rescue enters final phase",
-    "What will the end of the UN mission in Lebanon mean?",
-    "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war"
+    "New York mass shooter convicted of hate crimes, may face death penalty",
+    "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+    "UN Security Council recommends Catherine Pollard as interim chief",
+    "SpaceX catches Starship booster, part one of double catch",
+    "Eisenkot leaves for first meeting with President Trump",
+    "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+    "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+    "Six-storey building collapses in Konya, Turkiye",
+    "Poland detains four suspected of Russia-linked arson plots",
+    "Sirens sound as Kuwait comes under Iranian attack",
+    "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+    "North Korea adopts new measures to strengthen nuclear arsenal"
    ]
   },
   "un_news": {
-   "count": 30,
-   "titles": [
-    "The courage to speak out and defend human rights",
-    "Deepfakes: When proving the truth becomes harder than creating a lie",
-    "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-    "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-    "Internet Governance Forum closes with call for inclusive, accountable AI",
-    "Guterres urges continued UN reform as he presents final UN80 progress report",
-    "Afghanistan: ‘More and more children are going to die’ as clinics close",
-    "Anti-migrant sentiment growing worldwide: IOM chief",
-    "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-    "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-    "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-    "UN rights chief warns of humanitarian catastrophe in besieged Taiz"
-   ]
+   "count": 0,
+   "titles": []
   }
  },
  "cn": {
   "rows": [
    {
-    "name": "恒生科技ETF华泰柏瑞",
-    "grp": "跨境",
-    "chg": 2.51
-   },
-   {
-    "name": "军工ETF国泰",
-    "grp": "科技",
-    "chg": 2.22
-   },
-   {
-    "name": "纳指ETF国泰",
-    "grp": "跨境",
-    "chg": 2.0
-   },
-   {
-    "name": "中证1000ETF南方",
-    "grp": "宽基",
-    "chg": 1.64
-   },
-   {
-    "name": "光伏ETF华泰柏瑞",
-    "grp": "制造",
-    "chg": 1.57
-   },
-   {
-    "name": "日经ETF华夏",
-    "grp": "跨境",
-    "chg": 1.52
-   },
-   {
-    "name": "新能源车ETF华夏",
-    "grp": "制造",
-    "chg": 1.31
-   },
-   {
-    "name": "人工智能ETF易方达",
-    "grp": "科技",
-    "chg": 1.23
-   },
-   {
-    "name": "中证500ETF南方",
-    "grp": "宽基",
-    "chg": 1.01
-   },
-   {
-    "name": "房地产ETF南方",
-    "grp": "地产金融",
-    "chg": 0.57
-   },
-   {
-    "name": "证券ETF国泰",
-    "grp": "地产金融",
-    "chg": 0.52
-   },
-   {
     "name": "银行ETF华宝",
     "grp": "地产金融",
-    "chg": 0.11
-   },
-   {
-    "name": "煤炭ETF国泰",
-    "grp": "资源",
-    "chg": 0.08
-   },
-   {
-    "name": "医药ETF易方达",
-    "grp": "防御",
-    "chg": 0.0
-   },
-   {
-    "name": "十年国债ETF国泰",
-    "grp": "债券",
-    "chg": -0.02
-   },
-   {
-    "name": "上证50ETF华夏",
-    "grp": "宽基",
-    "chg": -0.11
-   },
-   {
-    "name": "半导体ETF国联安",
-    "grp": "科技",
-    "chg": -0.12
-   },
-   {
-    "name": "沪深300ETF华泰柏瑞",
-    "grp": "宽基",
-    "chg": -0.2
-   },
-   {
-    "name": "黄金ETF华安",
-    "grp": "商品",
-    "chg": -0.41
-   },
-   {
-    "name": "有色金属ETF南方",
-    "grp": "资源",
-    "chg": -0.98
+    "chg": 0.45
    },
    {
     "name": "消费ETF汇添富",
     "grp": "防御",
-    "chg": -1.23
+    "chg": 0.28
+   },
+   {
+    "name": "XD十年国债ETF国泰",
+    "grp": "债券",
+    "chg": 0.02
+   },
+   {
+    "name": "有色金属ETF南方",
+    "grp": "资源",
+    "chg": -0.08
+   },
+   {
+    "name": "煤炭ETF国泰",
+    "grp": "资源",
+    "chg": -0.17
+   },
+   {
+    "name": "上证50ETF华夏",
+    "grp": "宽基",
+    "chg": -0.21
+   },
+   {
+    "name": "证券ETF国泰",
+    "grp": "地产金融",
+    "chg": -0.21
+   },
+   {
+    "name": "新能源车ETF华夏",
+    "grp": "制造",
+    "chg": -0.24
+   },
+   {
+    "name": "房地产ETF南方",
+    "grp": "地产金融",
+    "chg": -0.38
+   },
+   {
+    "name": "纳指ETF国泰",
+    "grp": "跨境",
+    "chg": -0.45
+   },
+   {
+    "name": "沪深300ETF华泰柏瑞",
+    "grp": "宽基",
+    "chg": -0.52
+   },
+   {
+    "name": "黄金ETF华安",
+    "grp": "商品",
+    "chg": -0.73
+   },
+   {
+    "name": "医药ETF易方达",
+    "grp": "防御",
+    "chg": -0.78
+   },
+   {
+    "name": "日经ETF华夏",
+    "grp": "跨境",
+    "chg": -0.82
+   },
+   {
+    "name": "中证500ETF南方",
+    "grp": "宽基",
+    "chg": -0.91
+   },
+   {
+    "name": "军工ETF国泰",
+    "grp": "科技",
+    "chg": -1.33
+   },
+   {
+    "name": "恒生科技ETF华泰柏瑞",
+    "grp": "跨境",
+    "chg": -1.33
+   },
+   {
+    "name": "中证1000ETF南方",
+    "grp": "宽基",
+    "chg": -1.57
+   },
+   {
+    "name": "光伏ETF华泰柏瑞",
+    "grp": "制造",
+    "chg": -1.84
+   },
+   {
+    "name": "半导体ETF国联安",
+    "grp": "科技",
+    "chg": -2.37
+   },
+   {
+    "name": "人工智能ETF易方达",
+    "grp": "科技",
+    "chg": -2.79
    }
   ],
-  "median": 0.52,
-  "spread": 3.74,
+  "median": -0.52,
+  "spread": 3.24,
   "strong": [
-   "恒生科技ETF华泰柏瑞",
-   2.51
+   "银行ETF华宝",
+   0.45
   ],
   "weak": [
-   "消费ETF汇添富",
-   -1.23
+   "人工智能ETF易方达",
+   -2.79
   ]
  },
  "reach": [
@@ -237,9 +203,12 @@
   }
  ],
  "errors": {
-  "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
+  "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests"
+  "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
