@@ -1,56 +1,85 @@
 {
- "ts": "2026-12-24T03:38:09Z",
- "gdelt": {},
+ "ts": "2026-12-25T03:19:24Z",
+ "gdelt": {
+  "ai": {
+   "now": 3.081,
+   "ref": 2.8031,
+   "chg_pct": 9.9,
+   "points": 27,
+   "asof": "20261224T000000Z"
+  },
+  "ceasefire": {
+   "now": 1.3118,
+   "ref": 0.5256,
+   "chg_pct": 149.6,
+   "points": 27,
+   "asof": "20261224T000000Z"
+  },
+  "dedollar": {
+   "now": 0,
+   "ref": 0,
+   "chg_pct": null,
+   "points": 27,
+   "asof": "20261224T000000Z"
+  },
+  "oil": {
+   "now": 0.1926,
+   "ref": 0.1051,
+   "chg_pct": 83.3,
+   "points": 27,
+   "asof": "20261224T000000Z"
+  }
+ },
  "rss": {
   "bbc_world": {
-   "count": 28,
+   "count": 25,
    "titles": [
-    "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-    "US and China agree to extend trade truce by six months",
-    "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-    "Severe weather sweeps across US on busiest travel day before Christmas",
-    "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-    "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-    "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-    "Peru landslide death toll jumps as rescue efforts continue",
-    "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-    "Anthropic's internal AI agents could cheat safety controls, report says",
-    "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-    "Finland says unmanned object shot down after crossing eastern border with Russia"
+    "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+    "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "Christmas Eve storm bring flight chaos and flood warnings to US",
+    "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "Demand for cash jumps in Canada after cyber-attack warning",
+    "Belgium's king uses Christmas message to call for end to political crisis",
+    "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+    "Sale of Meta smart glasses banned in Netherlands",
+    "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+    "Australian mainland set for first white Christmas in 20 years",
+    "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+    "Singapore bus driver shot dead by police after dramatic expressway chase"
    ]
   },
   "bbc_business": {
    "count": 50,
    "titles": [
+    "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+    "Sale of Meta smart glasses banned in Netherlands",
     "US and China agree to extend trade truce by six months",
+    "Demand for cash jumps in Canada after cyber-attack warning",
+    "Giant airship company goes into administration",
     "Pet owners given more information on vet costs as reforms kick in",
     "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "Festive 1p supermarket veg sale causes farmer fury",
     "Why new US chip controls will be all but impossible to enforce",
     "Anthropic's internal AI agents could cheat safety controls, report says",
     "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-    "Festive 1p supermarket veg sale causes farmer fury",
-    "Why TV prices are beating inflation",
-    "China and EU criticise US move to restrict AI chip exports",
-    "UK government borrows less than expected in November",
-    "Roblox sued for 'empty promises' over child safety",
-    "'They could end up being your boss': The risks and rewards of workplace romances"
+    "Why TV prices are beating inflation"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Trump signs $1.4 trillion farm bill into law",
-    "Bolivia floods destroy homes as El Nino brings heavy rains",
-    "Can West Africa stay economically united after the Sahel split?",
-    "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-    "US judge halts Trump administration’s bid to expel Somali refugees",
-    "Catherine Pollard becomes first woman to lead UN on interim basis",
-    "US and China extend trade truce by 6 months, Trump administration says",
-    "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-    "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-    "Myanmar to pause offensives over Christmas as air strikes continue",
-    "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-    "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire"
+    "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+    "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+    "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+    "Can Libya overcome its divisions and build a unified army?",
+    "Gaza’s Christians mark fourth Christmas amid genocide",
+    "Libya reopens Tripoli International Airport after 12 years of closure",
+    "A Christmas message from the International Space Station",
+    "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+    "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+    "In call with Macron, Iranian president rejects cyberattack accusations",
+    "Libya’s eastern commander hands military command to son in succession move",
+    "What’s behind the $1 trillion US holiday shopping spree?"
    ]
   },
   "un_news": {
@@ -58,125 +87,7 @@
    "titles": []
   }
  },
- "cn": {
-  "rows": [
-   {
-    "name": "纳指ETF国泰",
-    "grp": "跨境",
-    "chg": 1.31
-   },
-   {
-    "name": "新能源车ETF华夏",
-    "grp": "制造",
-    "chg": 0.9
-   },
-   {
-    "name": "中证1000ETF南方",
-    "grp": "宽基",
-    "chg": 0.86
-   },
-   {
-    "name": "黄金ETF华安",
-    "grp": "商品",
-    "chg": 0.69
-   },
-   {
-    "name": "日经ETF华夏",
-    "grp": "跨境",
-    "chg": 0.49
-   },
-   {
-    "name": "中证500ETF南方",
-    "grp": "宽基",
-    "chg": 0.44
-   },
-   {
-    "name": "人工智能ETF易方达",
-    "grp": "科技",
-    "chg": 0.39
-   },
-   {
-    "name": "军工ETF国泰",
-    "grp": "科技",
-    "chg": 0.21
-   },
-   {
-    "name": "半导体ETF国联安",
-    "grp": "科技",
-    "chg": 0.13
-   },
-   {
-    "name": "十年国债ETF国泰",
-    "grp": "债券",
-    "chg": 0.03
-   },
-   {
-    "name": "证券ETF国泰",
-    "grp": "地产金融",
-    "chg": 0.0
-   },
-   {
-    "name": "沪深300ETF华泰柏瑞",
-    "grp": "宽基",
-    "chg": -0.15
-   },
-   {
-    "name": "银行ETF华宝",
-    "grp": "地产金融",
-    "chg": -0.22
-   },
-   {
-    "name": "恒生科技ETF华泰柏瑞",
-    "grp": "跨境",
-    "chg": -0.22
-   },
-   {
-    "name": "医药ETF易方达",
-    "grp": "防御",
-    "chg": -0.26
-   },
-   {
-    "name": "房地产ETF南方",
-    "grp": "地产金融",
-    "chg": -0.39
-   },
-   {
-    "name": "上证50ETF华夏",
-    "grp": "宽基",
-    "chg": -0.46
-   },
-   {
-    "name": "光伏ETF华泰柏瑞",
-    "grp": "制造",
-    "chg": -0.48
-   },
-   {
-    "name": "消费ETF汇添富",
-    "grp": "防御",
-    "chg": -0.68
-   },
-   {
-    "name": "有色金属ETF南方",
-    "grp": "资源",
-    "chg": -1.15
-   },
-   {
-    "name": "煤炭ETF国泰",
-    "grp": "资源",
-    "chg": -1.39
-   }
-  ],
-  "median": 0.0,
-  "spread": 2.7,
-  "strong": [
-   "纳指ETF国泰",
-   1.31
-  ],
-  "weak": [
-   "煤炭ETF国泰",
-   -1.39
-  ]
- },
+ "cn": {},
  "reach": [
   {
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=test&mode=artlist&maxrecords=1&format=json",
@@ -197,11 +108,8 @@
  "errors": {
   "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
+  "cn": "HTTPError:HTTP Error 502: Bad Gateway"
  }
 }
