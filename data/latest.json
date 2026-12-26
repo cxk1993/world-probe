@@ -1,85 +1,78 @@
 {
- "ts": "2026-12-25T03:19:24Z",
+ "ts": "2026-12-26T03:16:42Z",
  "gdelt": {
   "ai": {
-   "now": 3.081,
-   "ref": 2.8031,
-   "chg_pct": 9.9,
+   "now": 4.1885,
+   "ref": 3.2973,
+   "chg_pct": 27.0,
    "points": 27,
-   "asof": "20261224T000000Z"
+   "asof": "20261225T000000Z"
   },
-  "ceasefire": {
-   "now": 1.3118,
-   "ref": 0.5256,
-   "chg_pct": 149.6,
-   "points": 27,
-   "asof": "20261224T000000Z"
-  },
-  "dedollar": {
-   "now": 0,
+  "semis": {
+   "now": 0.4333,
    "ref": 0,
    "chg_pct": null,
    "points": 27,
-   "asof": "20261224T000000Z"
+   "asof": "20261225T000000Z"
   },
   "oil": {
-   "now": 0.1926,
-   "ref": 0.1051,
-   "chg_pct": 83.3,
+   "now": 0.0722,
+   "ref": 0.0284,
+   "chg_pct": 154.2,
    "points": 27,
-   "asof": "20261224T000000Z"
+   "asof": "20261225T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 25,
+   "count": 23,
    "titles": [
-    "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-    "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-    "Christmas Eve storm bring flight chaos and flood warnings to US",
-    "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+    "China warns of global economic chaos over US chip law",
+    "US storms leave thousands without power and travel disrupted on Christmas Day",
+    "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+    "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
     "Demand for cash jumps in Canada after cyber-attack warning",
-    "Belgium's king uses Christmas message to call for end to political crisis",
+    "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    "DR Congo floods kill at least 115 in Kinshasa",
     "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
     "Sale of Meta smart glasses banned in Netherlands",
-    "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-    "Australian mainland set for first white Christmas in 20 years",
-    "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-    "Singapore bus driver shot dead by police after dramatic expressway chase"
+    "Belgium's king uses Christmas message to call for end to political crisis",
+    "Australian mainland set for first white Christmas in 20 years"
    ]
   },
   "bbc_business": {
    "count": 50,
    "titles": [
+    "China warns of global economic chaos over US chip law",
     "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
     "Sale of Meta smart glasses banned in Netherlands",
     "US and China agree to extend trade truce by six months",
     "Demand for cash jumps in Canada after cyber-attack warning",
-    "Giant airship company goes into administration",
     "Pet owners given more information on vet costs as reforms kick in",
     "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "Giant airship company goes into administration",
     "Festive 1p supermarket veg sale causes farmer fury",
     "Why new US chip controls will be all but impossible to enforce",
     "Anthropic's internal AI agents could cheat safety controls, report says",
-    "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-    "Why TV prices are beating inflation"
+    "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-    "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
-    "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
-    "Can Libya overcome its divisions and build a unified army?",
-    "Gaza’s Christians mark fourth Christmas amid genocide",
-    "Libya reopens Tripoli International Airport after 12 years of closure",
-    "A Christmas message from the International Space Station",
-    "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-    "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-    "In call with Macron, Iranian president rejects cyberattack accusations",
-    "Libya’s eastern commander hands military command to son in succession move",
-    "What’s behind the $1 trillion US holiday shopping spree?"
+    "Families in DR Congo grieve over Christmas after deadly floods",
+    "US warship spotted off Cuban coast as fears of strike grow",
+    "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+    "Israeli military officer tells class to shoot four-year-old children",
+    "Iranians mark Christmas amid war and economic hardship",
+    "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+    "King Charles warns of technology’s potential for harm in Christmas message",
+    "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+    "Pro-unification parties agree to form Northern Cyprus government",
+    "AI Disaster Deadlines",
+    "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+    "Iran threatens US AI infrastructure if war resumes. What is at stake?"
    ]
   },
   "un_news": {
@@ -87,7 +80,125 @@
    "titles": []
   }
  },
- "cn": {},
+ "cn": {
+  "rows": [
+   {
+    "name": "银行ETF华宝",
+    "grp": "地产金融",
+    "chg": 0.77
+   },
+   {
+    "name": "证券ETF国泰",
+    "grp": "地产金融",
+    "chg": 0.52
+   },
+   {
+    "name": "纳指ETF国泰",
+    "grp": "跨境",
+    "chg": 0.45
+   },
+   {
+    "name": "消费ETF汇添富",
+    "grp": "防御",
+    "chg": 0.41
+   },
+   {
+    "name": "恒生科技ETF华泰柏瑞",
+    "grp": "跨境",
+    "chg": 0.0
+   },
+   {
+    "name": "十年国债ETF国泰",
+    "grp": "债券",
+    "chg": -0.08
+   },
+   {
+    "name": "上证50ETF华夏",
+    "grp": "宽基",
+    "chg": -0.14
+   },
+   {
+    "name": "新能源车ETF华夏",
+    "grp": "制造",
+    "chg": -0.41
+   },
+   {
+    "name": "有色金属ETF南方",
+    "grp": "资源",
+    "chg": -0.61
+   },
+   {
+    "name": "沪深300ETF华泰柏瑞",
+    "grp": "宽基",
+    "chg": -0.7
+   },
+   {
+    "name": "医药ETF易方达",
+    "grp": "防御",
+    "chg": -0.78
+   },
+   {
+    "name": "煤炭ETF国泰",
+    "grp": "资源",
+    "chg": -0.83
+   },
+   {
+    "name": "军工ETF国泰",
+    "grp": "科技",
+    "chg": -0.85
+   },
+   {
+    "name": "黄金ETF华安",
+    "grp": "商品",
+    "chg": -0.86
+   },
+   {
+    "name": "日经ETF华夏",
+    "grp": "跨境",
+    "chg": -1.03
+   },
+   {
+    "name": "中证500ETF南方",
+    "grp": "宽基",
+    "chg": -1.27
+   },
+   {
+    "name": "中证1000ETF南方",
+    "grp": "宽基",
+    "chg": -2.06
+   },
+   {
+    "name": "光伏ETF华泰柏瑞",
+    "grp": "制造",
+    "chg": -2.08
+   },
+   {
+    "name": "人工智能ETF易方达",
+    "grp": "科技",
+    "chg": -2.68
+   },
+   {
+    "name": "房地产ETF南方",
+    "grp": "地产金融",
+    "chg": -3.04
+   },
+   {
+    "name": "半导体ETF国联安",
+    "grp": "科技",
+    "chg": -3.19
+   }
+  ],
+  "median": -0.78,
+  "spread": 3.96,
+  "strong": [
+   "银行ETF华宝",
+   0.77
+  ],
+  "weak": [
+   "半导体ETF国联安",
+   -3.19
+  ]
+ },
  "reach": [
   {
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=test&mode=artlist&maxrecords=1&format=json",
@@ -106,10 +217,10 @@
   }
  ],
  "errors": {
-  "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
   "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
-  "cn": "HTTPError:HTTP Error 502: Bad Gateway"
+  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
