@@ -1,83 +1,89 @@
 {
- "ts": "2026-12-26T03:16:42Z",
+ "ts": "2026-12-27T02:45:08Z",
  "gdelt": {
+  "tsmc": {
+   "now": 0,
+   "ref": 0.097,
+   "chg_pct": -100.0,
+   "points": 28,
+   "asof": "20261227T000000Z"
+  },
   "ai": {
-   "now": 4.1885,
-   "ref": 3.2973,
-   "chg_pct": 27.0,
-   "points": 27,
-   "asof": "20261225T000000Z"
-  },
-  "semis": {
-   "now": 0.4333,
-   "ref": 0,
-   "chg_pct": null,
-   "points": 27,
-   "asof": "20261225T000000Z"
-  },
-  "oil": {
-   "now": 0.0722,
-   "ref": 0.0284,
-   "chg_pct": 154.2,
-   "points": 27,
-   "asof": "20261225T000000Z"
+   "now": 2.3598,
+   "ref": 3.5797,
+   "chg_pct": -34.1,
+   "points": 28,
+   "asof": "20261227T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 23,
+   "count": 31,
    "titles": [
-    "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-    "China warns of global economic chaos over US chip law",
-    "US storms leave thousands without power and travel disrupted on Christmas Day",
-    "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-    "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-    "Demand for cash jumps in Canada after cyber-attack warning",
-    "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-    "DR Congo floods kill at least 115 in Kinshasa",
-    "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-    "Sale of Meta smart glasses banned in Netherlands",
-    "Belgium's king uses Christmas message to call for end to political crisis",
-    "Australian mainland set for first white Christmas in 20 years"
+    "Hezbollah's top military commander targeted in air strike, Israel says",
+    "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "Beirut suspends all flights as protests block roads again after Christmas pause",
+    "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+    "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "At least 14 elderly people killed in retirement home fire in Brazil",
+    "Japan's defence minister admits failures over soldier's death",
+    "Love Is Blind South Africa fuels debate over paying bride prices"
    ]
   },
   "bbc_business": {
    "count": 50,
    "titles": [
+    "Boxing Day sales footfall down 11% year on year",
+    "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
     "China warns of global economic chaos over US chip law",
     "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
     "Sale of Meta smart glasses banned in Netherlands",
-    "US and China agree to extend trade truce by six months",
     "Demand for cash jumps in Canada after cyber-attack warning",
-    "Pet owners given more information on vet costs as reforms kick in",
     "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "US and China agree to extend trade truce by six months",
+    "Pet owners given more information on vet costs as reforms kick in",
     "Giant airship company goes into administration",
     "Festive 1p supermarket veg sale causes farmer fury",
-    "Why new US chip controls will be all but impossible to enforce",
-    "Anthropic's internal AI agents could cheat safety controls, report says",
-    "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic"
+    "Why new US chip controls will be all but impossible to enforce"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Families in DR Congo grieve over Christmas after deadly floods",
-    "US warship spotted off Cuban coast as fears of strike grow",
-    "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-    "Israeli military officer tells class to shoot four-year-old children",
-    "Iranians mark Christmas amid war and economic hardship",
-    "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
-    "King Charles warns of technology’s potential for harm in Christmas message",
-    "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-    "Pro-unification parties agree to form Northern Cyprus government",
-    "AI Disaster Deadlines",
-    "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
-    "Iran threatens US AI infrastructure if war resumes. What is at stake?"
+    "Could Sudan’s eastern front trigger a wider regional conflict?",
+    "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+    "Clashes erupt at anti-government protests in Israel",
+    "Arab bus driver attacked by group of yeshiva Jews",
+    "Dominican Republic seizes Cuba-bound fuel shipment",
+    "Iran war live: Israel claims attack on Hezbollah commander near Beirut",
+    "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+    "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+    "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+    "How Europe’s security organisation narrowly avoided a breakdown",
+    "Who are Manchester United’s top five January transfer window targets?",
+    "Halal butchery in France faces online Islamophobic attacks"
    ]
   },
   "un_news": {
-   "count": 0,
-   "titles": []
+   "count": 30,
+   "titles": [
+    "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
+    "Christmas in Gaza: Wishes of peace and justice for all",
+    "Yemen: Women forced into roadside births amid funding cuts",
+    "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+    "Making Christmas miracles possible in Ukraine’s frontline communities",
+    "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+    "War-torn Sudan launches polio vaccine drive in 12 states",
+    "UN urges ratification of cybercrime treaty as threat grows",
+    "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+    "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+    "UN chief: ‘Choose peace’ as millions face war this holiday season",
+    "Iran: Repression intensifies a year after protest crackdown"
+   ]
   }
  },
  "cn": {
@@ -217,10 +223,11 @@
   }
  ],
  "errors": {
-  "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
-  "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests"
+  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
