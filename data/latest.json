@@ -1,76 +1,79 @@
 {
- "ts": "2026-12-27T02:45:08Z",
+ "ts": "2026-12-28T03:09:28Z",
  "gdelt": {
-  "tsmc": {
-   "now": 0,
-   "ref": 0.097,
-   "chg_pct": -100.0,
-   "points": 28,
-   "asof": "20261227T000000Z"
-  },
   "ai": {
-   "now": 2.3598,
-   "ref": 3.5797,
-   "chg_pct": -34.1,
+   "now": 2.7387,
+   "ref": 2.8952,
+   "chg_pct": -5.4,
    "points": 28,
-   "asof": "20261227T000000Z"
+   "asof": "20261228T000000Z"
+  },
+  "oil": {
+   "now": 0.0938,
+   "ref": 0.3328,
+   "chg_pct": -71.8,
+   "points": 28,
+   "asof": "20261228T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 31,
+   "count": 24,
    "titles": [
-    "Hezbollah's top military commander targeted in air strike, Israel says",
-    "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-    "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-    "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-    "Beirut suspends all flights as protests block roads again after Christmas pause",
-    "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-    "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-    "At least 14 elderly people killed in retirement home fire in Brazil",
-    "Japan's defence minister admits failures over soldier's death",
-    "Love Is Blind South Africa fuels debate over paying bride prices"
+    "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "Serbia's student-led movement declares victory in presidential election",
+    "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+    "Funeral held for Hezbollah commander killed in Israeli strike",
+    "El Niño-linked heatwave in Bolivia kills 13, president says",
+    "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "Historic Paris BHV department store closes after 170 years",
+    "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+    "Two women killed by intercepted Houthi missile debris in Riyadh, officials say"
    ]
   },
   "bbc_business": {
    "count": 50,
    "titles": [
+    "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
     "Boxing Day sales footfall down 11% year on year",
     "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    "China warns of global economic chaos over US chip law",
+    "Historic Paris BHV department store closes after 170 years",
+    "Record rush to court before no-fault evictions ended",
     "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-    "Sale of Meta smart glasses banned in Netherlands",
     "Demand for cash jumps in Canada after cyber-attack warning",
+    "Sale of Meta smart glasses banned in Netherlands",
     "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-    "US and China agree to extend trade truce by six months",
-    "Pet owners given more information on vet costs as reforms kick in",
-    "Giant airship company goes into administration",
-    "Festive 1p supermarket veg sale causes farmer fury",
-    "Why new US chip controls will be all but impossible to enforce"
+    "US and China agree to extend trade truce by six months"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Could Sudan’s eastern front trigger a wider regional conflict?",
-    "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-    "Clashes erupt at anti-government protests in Israel",
-    "Arab bus driver attacked by group of yeshiva Jews",
-    "Dominican Republic seizes Cuba-bound fuel shipment",
-    "Iran war live: Israel claims attack on Hezbollah commander near Beirut",
-    "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-    "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-    "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
-    "How Europe’s security organisation narrowly avoided a breakdown",
-    "Who are Manchester United’s top five January transfer window targets?",
-    "Halal butchery in France faces online Islamophobic attacks"
+    "Three explosions in Beirut’s southern suburbs",
+    "China’s economy is entering 2027 burdened by consumers who won’t spend",
+    "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+    "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+    "Third Christmas stampede in Nigeria kills 12",
+    "Key Malaysian political coalition heeds king, agrees to stay in government",
+    "Serbia’s Saicic set to win presidential vote",
+    "After France, who will shape the Sahel?",
+    "How Trump’s fuel embargo is devastating healthcare in Cuba",
+    "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+    "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
+    "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return"
    ]
   },
   "un_news": {
    "count": 30,
    "titles": [
+    "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+    "Escalating violence forces thousands to flee in Sudan",
+    "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
     "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
     "Christmas in Gaza: Wishes of peace and justice for all",
     "Yemen: Women forced into roadside births amid funding cuts",
@@ -79,130 +82,127 @@
     "WHO supports national emergency medical teams in conflict-ravaged Yemen",
     "War-torn Sudan launches polio vaccine drive in 12 states",
     "UN urges ratification of cybercrime treaty as threat grows",
-    "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-    "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-    "UN chief: ‘Choose peace’ as millions face war this holiday season",
-    "Iran: Repression intensifies a year after protest crackdown"
+    "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks"
    ]
   }
  },
  "cn": {
   "rows": [
    {
-    "name": "银行ETF华宝",
-    "grp": "地产金融",
-    "chg": 0.77
+    "name": "军工ETF国泰",
+    "grp": "科技",
+    "chg": 0.75
    },
    {
-    "name": "证券ETF国泰",
-    "grp": "地产金融",
-    "chg": 0.52
+    "name": "光伏ETF华泰柏瑞",
+    "grp": "制造",
+    "chg": 0.49
    },
    {
-    "name": "纳指ETF国泰",
-    "grp": "跨境",
-    "chg": 0.45
+    "name": "煤炭ETF国泰",
+    "grp": "资源",
+    "chg": 0.33
    },
    {
-    "name": "消费ETF汇添富",
-    "grp": "防御",
-    "chg": 0.41
+    "name": "中证500ETF南方",
+    "grp": "宽基",
+    "chg": 0.02
    },
    {
-    "name": "恒生科技ETF华泰柏瑞",
-    "grp": "跨境",
+    "name": "人工智能ETF易方达",
+    "grp": "科技",
     "chg": 0.0
    },
    {
     "name": "十年国债ETF国泰",
     "grp": "债券",
-    "chg": -0.08
-   },
-   {
-    "name": "上证50ETF华夏",
-    "grp": "宽基",
-    "chg": -0.14
-   },
-   {
-    "name": "新能源车ETF华夏",
-    "grp": "制造",
-    "chg": -0.41
-   },
-   {
-    "name": "有色金属ETF南方",
-    "grp": "资源",
-    "chg": -0.61
-   },
-   {
-    "name": "沪深300ETF华泰柏瑞",
-    "grp": "宽基",
-    "chg": -0.7
-   },
-   {
-    "name": "医药ETF易方达",
-    "grp": "防御",
-    "chg": -0.78
-   },
-   {
-    "name": "煤炭ETF国泰",
-    "grp": "资源",
-    "chg": -0.83
-   },
-   {
-    "name": "军工ETF国泰",
-    "grp": "科技",
-    "chg": -0.85
-   },
-   {
-    "name": "黄金ETF华安",
-    "grp": "商品",
-    "chg": -0.86
-   },
-   {
-    "name": "日经ETF华夏",
-    "grp": "跨境",
-    "chg": -1.03
-   },
-   {
-    "name": "中证500ETF南方",
-    "grp": "宽基",
-    "chg": -1.27
+    "chg": -0.02
    },
    {
     "name": "中证1000ETF南方",
     "grp": "宽基",
-    "chg": -2.06
+    "chg": -0.08
    },
    {
-    "name": "光伏ETF华泰柏瑞",
-    "grp": "制造",
-    "chg": -2.08
-   },
-   {
-    "name": "人工智能ETF易方达",
-    "grp": "科技",
-    "chg": -2.68
-   },
-   {
-    "name": "房地产ETF南方",
+    "name": "银行ETF华宝",
     "grp": "地产金融",
-    "chg": -3.04
+    "chg": -0.22
+   },
+   {
+    "name": "沪深300ETF华泰柏瑞",
+    "grp": "宽基",
+    "chg": -0.23
    },
    {
     "name": "半导体ETF国联安",
     "grp": "科技",
-    "chg": -3.19
+    "chg": -0.27
+   },
+   {
+    "name": "上证50ETF华夏",
+    "grp": "宽基",
+    "chg": -0.28
+   },
+   {
+    "name": "房地产ETF南方",
+    "grp": "地产金融",
+    "chg": -0.3
+   },
+   {
+    "name": "日经ETF华夏",
+    "grp": "跨境",
+    "chg": -0.4
+   },
+   {
+    "name": "新能源车ETF华夏",
+    "grp": "制造",
+    "chg": -0.49
+   },
+   {
+    "name": "纳指ETF国泰",
+    "grp": "跨境",
+    "chg": -0.49
+   },
+   {
+    "name": "证券ETF国泰",
+    "grp": "地产金融",
+    "chg": -0.52
+   },
+   {
+    "name": "医药ETF易方达",
+    "grp": "防御",
+    "chg": -0.52
+   },
+   {
+    "name": "黄金ETF华安",
+    "grp": "商品",
+    "chg": -0.77
+   },
+   {
+    "name": "有色金属ETF南方",
+    "grp": "资源",
+    "chg": -1.08
+   },
+   {
+    "name": "消费ETF汇添富",
+    "grp": "防御",
+    "chg": -1.79
+   },
+   {
+    "name": "恒生科技ETF华泰柏瑞",
+    "grp": "跨境",
+    "chg": -2.46
    }
   ],
-  "median": -0.78,
-  "spread": 3.96,
+  "median": -0.28,
+  "spread": 3.21,
   "strong": [
-   "银行ETF华宝",
-   0.77
+   "军工ETF国泰",
+   0.75
   ],
   "weak": [
-   "半导体ETF国联安",
-   -3.19
+   "恒生科技ETF华泰柏瑞",
+   -2.46
   ]
  },
  "reach": [
@@ -224,10 +224,10 @@
  ],
  "errors": {
   "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
+  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
