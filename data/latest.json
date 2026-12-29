@@ -1,42 +1,50 @@
 {
- "ts": "2026-12-28T03:09:28Z",
+ "ts": "2026-12-29T04:49:53Z",
  "gdelt": {
-  "ai": {
-   "now": 2.7387,
-   "ref": 2.8952,
-   "chg_pct": -5.4,
+  "tsmc": {
+   "now": 0.162,
+   "ref": 0.0481,
+   "chg_pct": 236.8,
    "points": 28,
-   "asof": "20261228T000000Z"
+   "asof": "20261229T000000Z"
   },
-  "oil": {
-   "now": 0.0938,
-   "ref": 0.3328,
-   "chg_pct": -71.8,
+  "dedollar": {
+   "now": 0,
+   "ref": 0,
+   "chg_pct": null,
    "points": 28,
-   "asof": "20261228T000000Z"
+   "asof": "20261229T000000Z"
+  },
+  "taiwan": {
+   "now": 3.7391,
+   "ref": 1.4322,
+   "chg_pct": 161.1,
+   "points": 28,
+   "asof": "20261229T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 24,
+   "count": 23,
    "titles": [
+    "Hasina's foiled homecoming tests India's gamble on Bangladesh",
     "Trump says he will not sign bill that puts tight limits on AI chip exports",
     "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
     "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
     "Serbia's student-led movement declares victory in presidential election",
     "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
     "Funeral held for Hezbollah commander killed in Israeli strike",
+    "Japan executes man who stabbed 19 people to death in a care home",
     "El Niño-linked heatwave in Bolivia kills 13, president says",
     "Record Himalayan snow and rain raises threat of avalanches and landslides",
     "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-    "Historic Paris BHV department store closes after 170 years",
-    "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-    "Two women killed by intercepted Houthi missile debris in Riyadh, officials say"
+    "Historic Paris BHV department store closes after 170 years"
    ]
   },
   "bbc_business": {
    "count": 50,
    "titles": [
+    "'I'm not a size 10!' - Your rights to return Christmas presents",
     "Trump says he will not sign bill that puts tight limits on AI chip exports",
     "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
     "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -47,81 +55,120 @@
     "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
     "Demand for cash jumps in Canada after cyber-attack warning",
     "Sale of Meta smart glasses banned in Netherlands",
-    "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-    "US and China agree to extend trade truce by six months"
+    "South Korea's 'divorce of the century' closes as court confirms $700m settlement"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Three explosions in Beirut’s southern suburbs",
-    "China’s economy is entering 2027 burdened by consumers who won’t spend",
-    "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
-    "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
-    "Third Christmas stampede in Nigeria kills 12",
-    "Key Malaysian political coalition heeds king, agrees to stay in government",
-    "Serbia’s Saicic set to win presidential vote",
-    "After France, who will shape the Sahel?",
-    "How Trump’s fuel embargo is devastating healthcare in Cuba",
-    "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-    "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
-    "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return"
+    "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+    "UK watchdog warns consumers against sharing bank logins with AI agents",
+    "At least two dead, several missing in western Germany building collapse",
+    "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+    "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+    "Eastern Libya’s new military commander Saddam Haftar takes oath",
+    "What does the US stand to gain from attacking Cuba?",
+    "Southern Australia warned of ‘catastrophic’ bushfire risk",
+    "Trump blames Cuba for funding Black Lives Matter protests",
+    "Morocco’s Israel ties face public opposition over Gaza war",
+    "Why did the US attack Cuba?",
+    "US strikes Cuba live: Havana slams imperial aggression, vows no concessions"
    ]
   },
   "un_news": {
    "count": 30,
    "titles": [
+    "Afghanistan faces deepening humanitarian crisis in 2027",
+    "US military attack on Cuba violates international law says UN chief",
+    "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+    "UN envoy urges stronger protection for children caught in armed conflict",
+    "12 reasons to be optimistic about global health in 2027",
     "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
     "Escalating violence forces thousands to flee in Sudan",
     "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
     "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
     "Christmas in Gaza: Wishes of peace and justice for all",
     "Yemen: Women forced into roadside births amid funding cuts",
-    "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-    "Making Christmas miracles possible in Ukraine’s frontline communities",
-    "WHO supports national emergency medical teams in conflict-ravaged Yemen",
-    "War-torn Sudan launches polio vaccine drive in 12 states",
-    "UN urges ratification of cybercrime treaty as threat grows",
-    "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks"
+    "UN rights chief ‘appalled’ by US plan to deport Somali refugees"
    ]
   }
  },
  "cn": {
   "rows": [
    {
+    "name": "人工智能ETF易方达",
+    "grp": "科技",
+    "chg": 3.01
+   },
+   {
+    "name": "半导体ETF国联安",
+    "grp": "科技",
+    "chg": 2.23
+   },
+   {
     "name": "军工ETF国泰",
     "grp": "科技",
-    "chg": 0.75
+    "chg": 1.17
    },
    {
-    "name": "光伏ETF华泰柏瑞",
-    "grp": "制造",
-    "chg": 0.49
+    "name": "恒生科技ETF华泰柏瑞",
+    "grp": "跨境",
+    "chg": 1.16
    },
    {
-    "name": "煤炭ETF国泰",
-    "grp": "资源",
-    "chg": 0.33
+    "name": "日经ETF华夏",
+    "grp": "跨境",
+    "chg": 1.0
+   },
+   {
+    "name": "中证1000ETF南方",
+    "grp": "宽基",
+    "chg": 0.92
+   },
+   {
+    "name": "纳指ETF国泰",
+    "grp": "跨境",
+    "chg": 0.82
+   },
+   {
+    "name": "上证50ETF华夏",
+    "grp": "宽基",
+    "chg": 0.6
+   },
+   {
+    "name": "医药ETF易方达",
+    "grp": "防御",
+    "chg": 0.53
+   },
+   {
+    "name": "沪深300ETF华泰柏瑞",
+    "grp": "宽基",
+    "chg": 0.5
    },
    {
     "name": "中证500ETF南方",
     "grp": "宽基",
-    "chg": 0.02
+    "chg": 0.31
    },
    {
-    "name": "人工智能ETF易方达",
-    "grp": "科技",
+    "name": "证券ETF国泰",
+    "grp": "地产金融",
     "chg": 0.0
    },
    {
     "name": "十年国债ETF国泰",
     "grp": "债券",
-    "chg": -0.02
+    "chg": -0.06
    },
    {
-    "name": "中证1000ETF南方",
-    "grp": "宽基",
-    "chg": -0.08
+    "name": "黄金ETF华安",
+    "grp": "商品",
+    "chg": -0.11
+   },
+   {
+    "name": "消费ETF汇添富",
+    "grp": "防御",
+    "chg": -0.14
    },
    {
     "name": "银行ETF华宝",
@@ -129,80 +176,40 @@
     "chg": -0.22
    },
    {
-    "name": "沪深300ETF华泰柏瑞",
-    "grp": "宽基",
-    "chg": -0.23
-   },
-   {
-    "name": "半导体ETF国联安",
-    "grp": "科技",
-    "chg": -0.27
-   },
-   {
-    "name": "上证50ETF华夏",
-    "grp": "宽基",
-    "chg": -0.28
-   },
-   {
-    "name": "房地产ETF南方",
-    "grp": "地产金融",
-    "chg": -0.3
-   },
-   {
-    "name": "日经ETF华夏",
-    "grp": "跨境",
-    "chg": -0.4
-   },
-   {
     "name": "新能源车ETF华夏",
     "grp": "制造",
-    "chg": -0.49
-   },
-   {
-    "name": "纳指ETF国泰",
-    "grp": "跨境",
-    "chg": -0.49
-   },
-   {
-    "name": "证券ETF国泰",
-    "grp": "地产金融",
-    "chg": -0.52
-   },
-   {
-    "name": "医药ETF易方达",
-    "grp": "防御",
-    "chg": -0.52
-   },
-   {
-    "name": "黄金ETF华安",
-    "grp": "商品",
-    "chg": -0.77
+    "chg": -0.57
    },
    {
     "name": "有色金属ETF南方",
     "grp": "资源",
-    "chg": -1.08
+    "chg": -0.63
    },
    {
-    "name": "消费ETF汇添富",
-    "grp": "防御",
-    "chg": -1.79
+    "name": "煤炭ETF国泰",
+    "grp": "资源",
+    "chg": -1.17
    },
    {
-    "name": "恒生科技ETF华泰柏瑞",
-    "grp": "跨境",
-    "chg": -2.46
+    "name": "房地产ETF南方",
+    "grp": "地产金融",
+    "chg": -1.53
+   },
+   {
+    "name": "光伏ETF华泰柏瑞",
+    "grp": "制造",
+    "chg": -1.63
    }
   ],
-  "median": -0.28,
-  "spread": 3.21,
+  "median": 0.31,
+  "spread": 4.64,
   "strong": [
-   "军工ETF国泰",
-   0.75
+   "人工智能ETF易方达",
+   3.01
   ],
   "weak": [
-   "恒生科技ETF华泰柏瑞",
-   -2.46
+   "光伏ETF华泰柏瑞",
+   -1.63
   ]
  },
  "reach": [
@@ -223,11 +230,10 @@
   }
  ],
  "errors": {
-  "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
+  "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests"
+  "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
