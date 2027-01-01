@@ -53,3 +53,4 @@
 {"ts": "2026-12-29T04:49:53Z", "gdelt": {"tsmc": 0.162, "dedollar": 0, "taiwan": 3.7391}, "rss_count": {"bbc_world": 23, "bbc_business": 50, "aljazeera": 25, "un_news": 30}}
 {"ts": "2026-12-30T03:41:05Z", "gdelt": {"ai": 4.1285}, "rss_count": {"bbc_world": 28, "bbc_business": 49, "aljazeera": 25, "un_news": 0}}
 {"ts": "2026-12-31T03:48:57Z", "gdelt": {"ai": 4.7744, "semis": 0.557}, "rss_count": {"bbc_world": 27, "bbc_business": 49, "aljazeera": 25, "un_news": 30}}
+{"ts": "2027-01-01T03:56:54Z", "gdelt": {"dedollar": 0}, "rss_count": {"bbc_world": 37, "bbc_business": 49, "aljazeera": 25, "un_news": 30}}
