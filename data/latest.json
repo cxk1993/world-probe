@@ -1,82 +1,83 @@
 {
- "ts": "2027-01-01T03:56:54Z",
+ "ts": "2027-01-02T03:38:09Z",
  "gdelt": {
-  "dedollar": {
-   "now": 0,
-   "ref": 0.0018,
-   "chg_pct": -100.0,
+  "tsmc": {
+   "now": 0.0177,
+   "ref": 0.1008,
+   "chg_pct": -82.4,
    "points": 28,
-   "asof": "20270101T000000Z"
+   "asof": "20270102T000000Z"
+  },
+  "ceasefire": {
+   "now": 1.3663,
+   "ref": 0.628,
+   "chg_pct": 117.6,
+   "points": 28,
+   "asof": "20270102T000000Z"
+  },
+  "oil": {
+   "now": 0.1774,
+   "ref": 0.2479,
+   "chg_pct": -28.4,
+   "points": 28,
+   "asof": "20270102T000000Z"
   }
  },
  "rss": {
   "bbc_world": {
-   "count": 37,
+   "count": 41,
    "titles": [
-    "At least 60 dead after avalanche buries Kashmir village",
+    "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+    "Inside Havana shipyard targeted by US strikes",
+    "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+    "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+    "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+    "In pictures: World rings in new year with spectacular celebrations",
+    "Truck explosion in New York City injures eight people",
+    "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
     "Trump raises US auto tariffs on Canada in trade war escalation",
-    "'The toughest year for Cubans' - BBC reports from Havana",
-    "Trump says US working to get stranded Americans out of Cuba",
-    "Tornado hits LA as powerful storm upends California New Year celebrations",
     "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-    "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-    "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-    "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-    "Trump signs legislation to ban Chinese cars from US market",
-    "Tour bus crashes in Turkey, killing 23 and injuring 25",
-    "Al Jazeera cameraman killed in drone strike on hotel in Sudan"
+    "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles"
    ]
   },
   "bbc_business": {
-   "count": 49,
+   "count": 51,
    "titles": [
+    "Energy bills rise for millions as price cap jumps by 26%",
     "Trump raises US auto tariffs on Canada in trade war escalation",
     "Why has the US banned Chinese cars?",
     "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-    "Household energy bills forecast to fall in spring - but by just 1%",
     "Trump signs legislation to ban Chinese cars from US market",
     "Bet365 boss gets £276m payout but profits fall",
     "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    "Household energy bills forecast to fall in spring - but by just 1%",
     "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
     "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
     "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-    "Google says cutting-edge AI code stolen in Christmas hack",
-    "The end of the world? Why some experts are worried - and others aren't"
+    "Google says cutting-edge AI code stolen in Christmas hack"
    ]
   },
   "aljazeera": {
    "count": 25,
    "titles": [
-    "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-    "Gaza families live in dire conditions as world ushers in New Year",
-    "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-    "Trump announces 15 percent tariff on copper imports to US",
-    "Nigeria recalls UN ambassador over Cuba remarks",
-    "European leaders address war, economic challenges in New Year messages",
-    "Betting on the Cuba strike: What we know",
-    "Kenya aid cuts deepen refugee hunger",
-    "US raises tariffs on Canadian autos from 25 to 35 percent",
-    "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
-    "Danes brave icy North Sea for New Year’s Eve swim",
-    "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options"
+    "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+    "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+    "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+    "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+    "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+    "California hit by flash floods on New Year’s Day",
+    "Uganda’s Mount Elgon families fight to keep their land",
+    "Explosions reported in Tel Aviv and Jerusalem",
+    "Iran war live: Trump says Iran’s supreme leader may be dead after US strike",
+    "Trump says US and Israel have resumed strikes on Iran",
+    "Missile alerts issued across Ukraine after New Year ceasefire ends",
+    "Celebration and fear collide on Cuba’s revolutionary anniversary"
    ]
   },
   "un_news": {
-   "count": 30,
-   "titles": [
-    "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
-    "Gaza and West Bank: Palestinians still facing death and violence",
-    "Gaza farmers slowly return to damaged fields",
-    "General Assembly adopts trimmed $3.39 billion budget for 2027",
-    "Refugee and migrant deaths at sea rise despite fewer crossings",
-    "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
-    "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-    "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
-    "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-    "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
-    "Sudan: WFP reaches fewer people as funding falls short",
-    "Security Council LIVE: US attack on Cuba"
-   ]
+   "count": 0,
+   "titles": []
   }
  },
  "cn": {
@@ -201,8 +202,8 @@
  "reach": [
   {
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=test&mode=artlist&maxrecords=1&format=json",
-   "status": 200,
-   "bytes": 383
+   "status": 429,
+   "err": "http"
   },
   {
    "url": "https://worldmonitor.app/llms.txt",
@@ -216,12 +217,10 @@
   }
  ],
  "errors": {
-  "gdelt:hormuz": "JSONDecodeError:Expecting value: line 1 column 1 (char 0)",
-  "gdelt:tsmc": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:hormuz": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:ai": "HTTPError:HTTP Error 429: Too Many Requests",
   "gdelt:semis": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:ceasefire": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests",
-  "gdelt:oil": "HTTPError:HTTP Error 429: Too Many Requests"
+  "gdelt:dedollar": "HTTPError:HTTP Error 429: Too Many Requests",
+  "gdelt:taiwan": "HTTPError:HTTP Error 429: Too Many Requests"
  }
 }
